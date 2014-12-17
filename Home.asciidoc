@@ -2,7 +2,7 @@
 
 Welcome to the oasp4j-enterprise-security wiki!
 
-Please follow the [https://github.com/oasp/oasp-docgen/wiki#guidelines][OASP documentation guidelines] when contributing to this wiki.
+Please follow the https://github.com/oasp/oasp-docgen/wiki#guidelines[OASP documentation guidelines] when contributing to this wiki.
 
 TODO
 See the sidebar for the actual topics...
