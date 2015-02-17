@@ -1,4 +1,4 @@
-* link:Evaluation-of-OpenAM-and-Josso[Pre-Installation Info]
+* link:Evaluation-of-OpenAM-and-Josso[Evaluation and comparison of OpenAM and Josso]
 * link:guide-installation[Installation]
 * link:guide-configuration[Configuration]
 * link:guide-integration[Integration]
