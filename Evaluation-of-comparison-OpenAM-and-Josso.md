@@ -1,5 +1,3 @@
-# Evaluation and comparison of the access managers OpenAM and JOSSO
-
 ### Criteria for the evaluation of each access manager
 
 * Usability 
