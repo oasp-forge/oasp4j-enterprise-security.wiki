@@ -8,4 +8,4 @@
 ![OpenDJ](http://fs1.directupload.net/images/150310/gmay4syu.png)
 ![OpenDJ Test User](http://fs2.directupload.net/images/150310/yvta9myz.png)
 
-OpenDJ is installed and some test user are created. Connecting OpenAM with OpenDJ.
+OpenDJ is installed and some test user are created. Next step is [connecting OpenAM with OpenDJ](https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Connecting-OpenAM-with-OpenDJ).
