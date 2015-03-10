@@ -11,7 +11,7 @@ In this chapter a brief introduction and experiences with the installation part 
 
 === Prerequisites
 
-* Java Development Kit
+* http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html[Java Development Kit 1.7+]
 * http://tomcat.apache.org/download-70.cgi[Apache Tomcat 7] or other Java based Web-Server (Tomcat is recommended)
 * https://backstage.forgerock.com/#!/downloads/OpenAM/OpenAM%20Enterprise/12.0.0/OpenAM%2012/zip#list[OpenAM 12.0.0 Enterprise] (registration seems to be required) use of nightly-builds or sources might also be possible
 
@@ -30,8 +30,8 @@ Here also a FQDN for openDJ was added.
 
 ==== Step 2: Java Environment and Web Server (Tomcat)
 
-Make sure that JDK 1.7+ is installed on the targeted system and 
-
+. Make sure that JDK 1.7+ is installed on the targeted system and the Java Environment Variable is set properly. (the commands "Java -version" and "javac -version" in CLI should return the installed Java version)
+. http://tomcat.apache.org/tomcat-7.0-doc/setup.html[Install Tomcat] by extracting the downloaded Tomcat Verions.
 
 
 
