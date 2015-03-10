@@ -1,3 +1,19 @@
 = Installation of Access-Manager
 
-TODO
+== OpenAM 12.0.0
+
+In this chapter a brief introduction and experiences with the installation part of OpenAM 12.0.0 will be documented.
+
+=== Usefull Links
+
+* http://docs.forgerock.org/en/index.html?product=openam[OpenAM Documentation]
+* http://docs.forgerock.org/en/openam/11.0.0/install-guide/[Installation Guide (version 11.0.0)]
+
+=== Prerequisites
+
+* Java Development Kit
+* http://tomcat.apache.org/download-70.cgi[Apache Tomcat 7] or other Web-Server 
+
+
+
+
