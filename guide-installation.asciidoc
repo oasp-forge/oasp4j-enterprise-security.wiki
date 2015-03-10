@@ -2,7 +2,7 @@
 
 == OpenAM 12.0.0
 
-In this chapter a brief introduction and experiences with the installation part of OpenAM 12.0.0 will be documented.
+In this chapter a brief introduction and experiences with the installation part of OpenAM 12.0.0 will be documented. At the moment this will just cover the installation of OpenAM, but will later be extended by guides for the Web Policy Agent etc.
 
 === Usefull Links
 
@@ -12,7 +12,19 @@ In this chapter a brief introduction and experiences with the installation part 
 === Prerequisites
 
 * Java Development Kit
-* http://tomcat.apache.org/download-70.cgi[Apache Tomcat 7] or other Web-Server 
+* http://tomcat.apache.org/download-70.cgi[Apache Tomcat 7] or other Java based Web-Server (Tomcat is recommended)
+* https://backstage.forgerock.com/#!/downloads/OpenAM/OpenAM%20Enterprise/12.0.0/OpenAM%2012/zip#list[OpenAM 12.0.0 Enterprise] (registration seems to be required) use of nightly-builds or sources might also be possible
+
+=== Installation
+
+==== Step 1: Preparing a Fully-Qualified Domain Name
+
+The first Step that is recommended and mandatory for running OpenAM on the targeted system is to setup a http://en.wikipedia.org/wiki/Fully_qualified_domain_name[Fully-Qualified Domain Name]. This is neccessary because OpenAM uses HTTP Cookies to keep track of sessions for single sign on, and setting and reading cookies depends on the Server Name and Domain.
+
+How to: For getting started on can edit the host-file of the targeted system that should run OpenAM. The way the host-file is edited depends on the OS that runs on the system.
+image::http://fs1.directupload.net/images/150310/zyphczdp.png[Not available]
+
+
 
 
 
