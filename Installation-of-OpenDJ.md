@@ -1,0 +1,10 @@
+1. Download [OpenDJ 2.6.0.zip](https://backstage.forgerock.com/#!/downloads/OpenDJ) file and unzip the folder to the desired path
+2. Follow the QuickSetup installation. At first create the database without entries. Do not start the server automatically.
+![Installation Guide](http://fs2.directupload.net/images/150310/c57xbgtv.png)
+3. Start the server with start-ds.bin file which you can find .../opendj/bin/start-ds.bin
+4. Afterwards start ControlPanel which you can find .../opendj/bin/ControlPanel
+![Control Panel OpenDJ](http://fs2.directupload.net/images/150310/oji2jass.png)
+5. For generating test user, select „Neuer Basis-DN“
+![OpenDJ](http://fs1.directupload.net/images/150310/gmay4syu.png)
+![OpenDJ Test User](http://fs2.directupload.net/images/150310/yvta9myz.png)
+
