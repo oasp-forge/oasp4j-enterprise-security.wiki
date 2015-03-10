@@ -26,7 +26,11 @@ How to: For getting started on can edit the host-file of the targeted system tha
 . For Windows the host-file is typically located at %sysroot%\Windows\System32\drivers\etc\ edit it by opening in preferred Editor (as admin). Under Linux the Command Line might be the preferred Tool here :)
 . add a FQDN (for example "openam.sixgems.org") at the end of the host file which points to the Loopback address (127.0.0.1). Afterwards the end of the host-file should look equal to this:
 +127.0.0.1	openam.sixgems.org opendj.sixgems.org+
-Here also a FQDN for opendj was added
+Here also a FQDN for openDJ was added.
+
+==== Step 2: Java Environment and Web Server (Tomcat)
+
+Make sure that JDK 1.7+ is installed on the targeted system and 
 
 
 
