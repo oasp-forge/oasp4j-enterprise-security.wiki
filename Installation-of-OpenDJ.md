@@ -8,3 +8,4 @@
 ![OpenDJ](http://fs1.directupload.net/images/150310/gmay4syu.png)
 ![OpenDJ Test User](http://fs2.directupload.net/images/150310/yvta9myz.png)
 
+OpenDJ is installed and some test user are created. Connecting OpenAM with OpenDJ.
