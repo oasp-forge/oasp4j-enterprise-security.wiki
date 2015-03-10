@@ -38,7 +38,18 @@ Here also a FQDN for openDJ was added.
 ==== Step 3: OpenAM installation
 
 . Download OpenAM 12.0.0 .war Version linked in Prerequisites-Section or alternatively a https://forgerock.org/downloads/openam-builds/[Nightly-Build]
-. Deploy the OpenAM .war File in Tomcat as openam.war. There are multiple ways to achive this. One is to simply copy the war file (renamed to openam.war) in the webapps Folder of the Tomcat Installation %TomcatFolder%/webapps. OpenAM will automatically be deployed and should afterwards be reachable by the link http://openam.example.com:8080/openam
+. Deploy the OpenAM .war File in Tomcat as openam.war. There are multiple ways to achieve this. One is to simply copy the war file (renamed to openam.war) in the webapps Folder of the Tomcat Installation %TomcatFolder%/webapps. OpenAM will automatically be deployed and should afterwards be reachable by the link http://openam.example.com:8080/openam.
+. On the OpenAM home page, click Create Default Configuration.
+. Review the software license agreement. If you agree to the license, click "I
+accept the license agreement", and then click Continue.
+. Set the Default User [amAdmin] password to [AnyPassword] and the Default
+Policy Agent [UrlAccessAgent] password to [AnyOtherPassword], and then click Create
+Configuration to configure OpenAM.
+. When you see the Configuration Complete! dialog, click the Proceed to Login
+link, and then log in as amadmin with password password.
+After login, OpenAM should direct you to the console at http://openam.
+example.com:8080/openam/task/Home and then to the Common Tasks tab.
+
 
 
 
