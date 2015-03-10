@@ -21,7 +21,7 @@ In this chapter a brief introduction and experiences with the installation part 
 
 The first Step that is recommended and mandatory for running OpenAM on the targeted system is to setup a http://en.wikipedia.org/wiki/Fully_qualified_domain_name[Fully-Qualified Domain Name] (FQDN). This is neccessary because OpenAM uses HTTP Cookies to keep track of sessions for single sign on, and setting and reading cookies depends on the Server Name and Domain.
 
-How to: For getting started on can edit the host-file of the targeted system that should run OpenAM. The way the host-file is edited depends on the OS that runs on the system:
+How to: For getting started you can edit the host-file of the targeted system that should run OpenAM. The way the host-file is edited depends on the OS that runs on the system:
 
 . For Windows the host-file is typically located at %sysroot%\Windows\System32\drivers\etc\ edit it by opening in preferred Editor (as admin). Under Linux the Command Line might be the preferred Tool here :)
 . add a FQDN (for example "openam.sixgems.org") at the end of the host file which points to the Loopback address (127.0.0.1). Afterwards the end of the host-file should look equal to this:
