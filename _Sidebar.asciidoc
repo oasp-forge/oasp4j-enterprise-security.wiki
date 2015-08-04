@@ -5,4 +5,5 @@
 . link:Installation-and-Configuration-of-ApacheDS[ApacheDS]
 * link:guide-configuration[Configuration]
 . link:Connecting-OpenAM-with-an-Identity-Provider[Identity provider to OpenAM]
+. link:Connecting-ApacheDS-with-Identity-Manager-OpenIDM[Identity provider to OpenIDM]
 * link:guide-integration[Integration]
