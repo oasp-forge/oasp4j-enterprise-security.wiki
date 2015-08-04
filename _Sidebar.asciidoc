@@ -4,4 +4,5 @@
 . link:Installation-and-Configuration-of-OpenDJ[OpenDJ]
 . link:Installation-and-Configuration-of-ApacheDS[ApacheDS]
 * link:guide-configuration[Configuration]
+. link:Connecting-OpenAM-with-an-Identity-Provider[Identity provider to OpenAM]
 * link:guide-integration[Integration]
