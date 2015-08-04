@@ -1,5 +1,3 @@
-= Installation of Access-Manager
-
 == OpenAM 12.0.0 (Guide in progress)
 
 In this chapter a brief introduction and experiences with the installation part of OpenAM 12.0.0 will be documented. At the moment this will just cover the installation of OpenAM, but will later be extended by guides for the Web Policy Agent etc.
