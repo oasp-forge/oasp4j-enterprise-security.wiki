@@ -29,3 +29,6 @@ Before connecting OpenIDM to ApacheDS, configure ApacheDS server and a connectio
 
 9. It is possible to make an automaticaly reconciliation, so OpenIDM storage is automatically synchronized to ApacheDS. Select the tab "Scheduling", "Add reconciliation schedule" and select desired interval.
 ![Step 12](http://fs2.directupload.net/images/150807/yqfkgd2k.jpg)
+
+10. After executing the reconciliation, OpenIDM and ApacheDS is synchronized.
+![Step 13](http://fs1.directupload.net/images/150807/f4778eu6.jpg)
