@@ -12,6 +12,9 @@ Before connecting OpenIDM to ApacheDS, configure ApacheDS server and a connectio
 
 4. At first, select ApacheDS as a source - select ApacheDS with "Add to Mapping". As target select the OpenIDM internal user directory "user". Then select "Create mapping" to accomplish the mapping.
 ![Step 5](http://fs1.directupload.net/images/150807/yewv4e9r.jpg)
+![Step 6](http://fs1.directupload.net/images/150807/d75vqexp.jpg)
 
+5. The next step is to create a Mapping from ApacheDS Attributes to Attributes of internal OpenIDM storage, to create the mapping select "Add Property" and add all needed attributes.
+![Step 7](http://fs2.directupload.net/images/150807/mfx346zu.jpg)
 
 
