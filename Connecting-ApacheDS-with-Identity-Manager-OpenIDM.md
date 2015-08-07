@@ -1,1 +1,12 @@
-todo
+Before connecting OpenIDM to ApacheDS, configure ApacheDS server and a connection, start the server. Since the ApacheDS server is running and OpenIDM is installed a connection between ApacheDS and OpenIDM have to be created.
+
+1. Create a connection to your LDAP provider with "New connector". Select as Connection Type "Ldap connection", as Ldap Type "Generic Ldap Configuration" and your Base DN in Base context field. 
+![Step 1](http://fs2.directupload.net/images/150807/uyr5g8nz.jpg)
+![Step 2](http://fs1.directupload.net/images/150807/a87q5eb4.jpg)
+
+2. After all required data is entered, validate connection with correspondning button on the page bellow. Then select "Add ObjectType" for selecting LDAP Attributes with "Add Property". Do not delete preselected __NAME__ (DN of each Person) and __PASSWORD__ attributes. After all required attributes are added, save your changes with "Save ObjectType and save" on the page below.
+![Step 3](http://fs2.directupload.net/images/150807/2gbogkn3.jpg)
+
+
+
+
