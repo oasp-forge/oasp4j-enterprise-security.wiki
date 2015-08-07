@@ -14,7 +14,10 @@ Before connecting OpenIDM to ApacheDS, configure ApacheDS server and a connectio
 ![Step 5](http://fs1.directupload.net/images/150807/yewv4e9r.jpg)
 ![Step 6](http://fs1.directupload.net/images/150807/d75vqexp.jpg)
 
-5. The next step is to create a Mapping from ApacheDS Attributes to Attributes of internal OpenIDM storage, to create the mapping select "Add Property" and add all needed attributes.
+5. The next step is to create a Mapping from ApacheDS Attributes to Attributes of internal OpenIDM storage, to create the mapping select "Add Property" and add all needed attributes. Save properties, after you are finished.
 ![Step 7](http://fs2.directupload.net/images/150807/mfx346zu.jpg)
 
+6. For testing, whether the mapping is successful, select "Correlation" and "Reconcile now". After reconcilation is done, users from ApacheDS should be visible on the page below. Users from ApacheDS can be viewed, but they are not synchronized to OpenIDM. For synchronization see Step 9.
+![Step 8](http://fs2.directupload.net/images/150807/66m3xs8u.jpg)
 
+7. After the mapping ApacheDS to OpenIDM is done, the second mapping have to be created. Repeat Steps 3 - 6, but now with Users as a source and ApacheDS as a target.
