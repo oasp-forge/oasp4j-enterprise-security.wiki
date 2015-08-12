@@ -3,6 +3,7 @@ OpenIDM Integrators Guide chapter: [Overview of the Self-Service UI](http://open
 To enable self-registration for users open ../openidm/conf/ui-configuration.json file
 
 `{`
+
     `"configuration" : {`
 
         `"selfRegistration" : true,`
