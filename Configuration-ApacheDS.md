@@ -1,4 +1,5 @@
 ### Helpfull Links: 
+* [ApacheDS Users Guide](https://directory.apache.org/studio/users-guide.html)
 * [Ldap Attributes and ObjectClasses](http://www.zytrax.com/books/ldap/ape/)
 
 After ApacheDS is installed follow following steps: 
