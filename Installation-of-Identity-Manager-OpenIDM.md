@@ -9,9 +9,9 @@
 3. Run the _../openidm/startup.bat_ File to start OpenIDM
 
 If OpenIDM runs, you can access the Dashboard for 
-### admins: https://openam.sixgems.org:8443/admin 
+### admins: ...:8443/admin 
   initial credentials: 
 * username: openidm-admin 
 * pw: openidm-admin
 
-### users: https://openam.sixgems.org:8443/openidmui/index.html
+### users: ...:8443/openidmui/index.html
