@@ -13,4 +13,5 @@ Set "selfRegistration" to true.
 Now users can make a self registration for the System and can access it at _..:8443/openidmui/index.html#login/_
 ![Self Registration](http://fs2.directupload.net/images/150812/cskq48r2.jpg)
 
-The UI Path for users can be changed under ../openidm/conf/ui.context-enduser.json. Change the setting as followed `"urlContextRoot" : "/desiredurl"`. More Infos: [Integrators Guide: UI Path](http://openidm.forgerock.org/doc/bootstrap/integrators-guide/#ui-path). 
+* The UI Path for users can be changed under _../openidm/conf/ui.context-enduser.json_. Change the setting as followed `"urlContextRoot" : "/desiredurl"`. More Infos: [Integrators Guide: UI Path](http://openidm.forgerock.org/doc/bootstrap/integrators-guide/#ui-path).
+* The UI Design of User Login Page can be changed under _../openidm/openidm/conf/ui-themeconfig.json_. More Infos: [Integrators Guide UI-Customizing](http://openidm.forgerock.org/doc/bootstrap/integrators-guide/#ui-customizing)
