@@ -8,8 +8,6 @@ To enable self-registration for users open ../openidm/conf/ui-configuration.json
 
         `"selfRegistration" : true,`
 
-`... `   
-
 Set "selfRegistration" to true.
 
 Now users can make a self registration for the System and can access it at _..:8443/openidmui/index.html#login/_
