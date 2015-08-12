@@ -1,7 +1,7 @@
-## Configuration
-
-Helpfull Links: 
+### Helpfull Links: 
 * [Ldap Attributes and ObjectClasses](http://www.zytrax.com/books/ldap/ape/)
+
+After ApacheDS is installed follow following steps: 
 
 1. Start ApacheDS with .../ApacheDirectoryStudio/ApacheDirectoryStudio.exe
 2. Create a new ApacheDS Server
