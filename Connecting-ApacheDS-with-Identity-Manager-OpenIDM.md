@@ -3,6 +3,7 @@
 * [Download OpenIDM](https://backstage.forgerock.com/#!/downloads) (used Version 3.1.0)
 * [OpenIDM Installation Guide](http://openidm.forgerock.org/doc/bootstrap/install-guide/)
 * [OpenIDM Integrator Guide](http://openidm.forgerock.org/doc/bootstrap/integrators-guide/)
+* [OpenIDM Mapping Chapter](http://docs.forgerock.org/en/openidm/2.0.2/integrators-guide/OpenIDM-Integrators-Guide/chap-synchronization.html)
 
 Before connecting OpenIDM to ApacheDS, configure ApacheDS server and a connection, start the server. Since the ApacheDS server is running and OpenIDM is installed a connection between ApacheDS and OpenIDM have to be created.
 
