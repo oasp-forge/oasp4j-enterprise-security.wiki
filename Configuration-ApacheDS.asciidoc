@@ -2,7 +2,7 @@
 * [ApacheDS Users Guide](https://directory.apache.org/studio/users-guide.html)
 * [Ldap Attributes and ObjectClasses](http://www.zytrax.com/books/ldap/ape/)
 
-CAUTION: Caution.
+TIP: Caution.
 
 After ApacheDS is installed follow following steps: 
 
