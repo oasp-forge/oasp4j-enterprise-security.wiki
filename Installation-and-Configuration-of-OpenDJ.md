@@ -7,7 +7,7 @@
 5. Create a new „Basis-DN“ by selecting „Neuer Basis-DN“. If desired, it is possible to generate test users.
 ![OpenDJ](http://fs1.directupload.net/images/150310/gmay4syu.png)
 ![OpenDJ Test User](http://fs2.directupload.net/images/150310/yvta9myz.png)
-7. For creating a real user select "Einträge verwalten", so you can create a new user by selecting a "Neuer Benutzer" at your created „Basis-DN“.
+7. To create a real user select "Einträge verwalten", then you can create a new user by selecting a "Neuer Benutzer" on your created „Basis-DN“.
 ![OpenDJ new user](http://fs2.directupload.net/images/150310/il98x8ov.png)
 
 OpenDJ is installed and some test users are created. Next step is [connecting OpenAM with OpenDJ](https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Connecting-OpenAM-with-OpenDJ).
