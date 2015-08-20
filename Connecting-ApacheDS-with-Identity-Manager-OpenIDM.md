@@ -37,8 +37,7 @@ Then policies / rules for actions should be selected like on the picture below
 8. When the mapping is done, synchronization have to be activeted, so any changes on the data through OpenIDM is saved to ApacheDS. To achieve it select the "Reconciliation" tab and select "Default Actions" for "Current Policy", save changes. 
 ![Step 11](http://fs1.directupload.net/images/150820/w8xfga9s.jpg)
 
-9. It is possible to make an automaticaly reconciliation, so OpenIDM storage is automatically synchronized to ApacheDS. Select the tab "Scheduling", "Add reconciliation schedule" and select desired interval.
+9. It is possible to make an automaticaly reconciliation, so OpenIDM storage is automatically synchronized to ApacheDS. Select for both mappings the tab "Scheduling", "Add reconciliation schedule" and select desired interval.
 ![Step 12](http://fs2.directupload.net/images/150807/yqfkgd2k.jpg)
 
-10. After executing the reconciliation, OpenIDM and ApacheDS is synchronized.
-![Step 13](http://fs1.directupload.net/images/150807/f4778eu6.jpg)
+10. After executing the reconciliation, OpenIDM and ApacheDS is synchronized. If there are some changes in userdata in ApacheDS, OpenIDM synchronizes automaticaly. 
