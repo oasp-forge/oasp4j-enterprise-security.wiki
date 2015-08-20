@@ -5,7 +5,7 @@
 * [OpenIDM Integrator Guide](http://openidm.forgerock.org/doc/bootstrap/integrators-guide/)
 * [OpenIDM Mapping Chapter](http://docs.forgerock.org/en/openidm/2.0.2/integrators-guide/OpenIDM-Integrators-Guide/chap-synchronization.html)
 
-Before connecting OpenIDM to ApacheDS, configure ApacheDS server and a connection, start the server. Since the ApacheDS server is running and OpenIDM is installed a connection between ApacheDS and OpenIDM have to be created.
+Before connecting OpenIDM to ApacheDS, configure ApacheDS server and a connection, start the server. Since the ApacheDS server is running and OpenIDM is installed a connection between ApacheDS and OpenIDM have to be created. It is possible to configure OpenIDM per config files, but also with the user interface. In this guide you can find the instruction how to create a connection per user interface and how to configure mappings both per user interface and configuration files.
 
 1. Create a connection to your LDAP provider with "New connector". Select as Connection Type "Ldap connection", as Ldap Type "Generic Ldap Configuration" and your Base DN in Base context field. 
 ![Step 1](http://fs2.directupload.net/images/150807/uyr5g8nz.jpg)
@@ -13,6 +13,12 @@ Before connecting OpenIDM to ApacheDS, configure ApacheDS server and a connectio
 
 2. After all required data is entered, validate connection with correspondning button on the page bellow. Then select "Add ObjectType" for selecting LDAP Attributes with "Add Property". Do not delete preselected __NAME__ (DN of each Person) and __PASSWORD__ attributes. After all required attributes are added, save your changes with "Save ObjectType and save" on the page below. Click "Add" to create the configured connection.
 ![Step 3](http://fs2.directupload.net/images/150820/w4u4idsa.jpg)
+
+## Configuration of mapping per configuration file
+
+//todo
+
+## Configuration of mapping per user interface
 
 3. After the connection is created bidirectional mapping is needed. At one side a mapping from OpenIDM to ApacheDS and the other way around. To create a new Mapping select "New Mapping". 
 ![Step 4](http://fs1.directupload.net/images/150807/9x6jjm5m.jpg)
@@ -40,4 +46,4 @@ Then policies / rules for actions should be selected like on the picture below
 9. It is possible to make an automaticaly reconciliation, so OpenIDM storage is automatically synchronized to ApacheDS. Select for both mappings the tab "Scheduling", "Add reconciliation schedule" and select desired interval.
 ![Step 12](http://fs2.directupload.net/images/150807/yqfkgd2k.jpg)
 
-10. After executing the reconciliation, OpenIDM and ApacheDS is synchronized. If there are some changes in userdata in ApacheDS, OpenIDM synchronizes automaticaly. 
+10. After executing the reconciliation, OpenIDM and ApacheDS is synchronized. If there are some changes in userdata in ApacheDS, OpenIDM synchronizes automaticaly.
