@@ -16,7 +16,156 @@ Before connecting OpenIDM to ApacheDS, configure ApacheDS server and a connectio
 
 ## Configuration of mapping per configuration file
 
-//todo
+After a connection to your Identity Provider is created it is possible to make the configuration of mapping per config-file. The path of the config file for the mapping: _../openidm/conf/sync.json_ 
+
+Preconfigured **sync.json**
+`{`
+    `"mappings" : [`
+        `{`
+            `"target" : "managed/user",`
+            `"properties" : [`
+                `{`
+                    `"target" : "displayName",`
+                    `"source" : "cn"`
+                `},`
+                `{`
+                    `"target" : "givenName",`
+                    `"source" : "givenName"`
+                `},`
+                `{`
+                    `"target" : "mail",`
+                    `"source" : "mail"`
+                `},`
+                `{`
+                    `"target" : "telephoneNumber",`
+                    `"source" : "telephoneNumber"`
+                `},`
+                `{`
+                    `"target" : "sn",`
+                    `"source" : "sn"`
+                `},`
+                `{`
+                    `"target" : "userName",`
+                    `"source" : "uid"`
+                `}`
+            `],`
+            `"source" : "system/apacheds/__ACCOUNT__",`
+            `"policies" : [`
+                `{`
+                    `"action" : "UPDATE",`
+                    `"situation" : "CONFIRMED"`
+                `},`
+                `{`
+                    `"action" : "UPDATE",`
+                    `"situation" : "FOUND"`
+                `},`
+                `{`
+                    `"action" : "CREATE",`
+                    `"situation" : "ABSENT"`
+                `},`
+                `{`
+                    `"action" : "EXCEPTION",`
+                    `"situation" : "AMBIGUOUS"`
+                `},`
+                `{`
+                    `"action" : "CREATE",`
+                    `"situation" : "MISSING"`
+                `},`
+                `{`
+                    `"action" : "DELETE",`
+                    `"situation" : "SOURCE_MISSING"`
+                `},`
+                `{`
+                    `"action" : "IGNORE",`
+                    `"situation" : "UNQUALIFIED"`
+                `},`
+                `{`
+                    `"action" : "IGNORE",`
+                    `"situation" : "UNASSIGNED"`
+                `}`
+            `],`
+            `"name" : "sourceApacheds__ACCOUNT___managedUser"`
+        `},`
+        `{`
+            `"target" : "system/apacheds/__ACCOUNT__",`
+            `"links" : "sourceApacheds__ACCOUNT___managedUser",`
+            `"properties" : [`
+                `{`
+                    `"target" : "givenName",`
+                    `"source" : "givenName"`
+                `},`
+                `{`
+                    `"target" : "sn",`
+                    `"source" : "sn"`
+                `},`
+                `{`
+                    `"target" : "cn",`
+                    `"source" : "",`
+                    `"transform" : {`
+                        `"type" : "text/javascript",`
+                        `"source" : "source.displayName || (source.givenName + ' ' + source.sn);"`
+                    `}`
+                `},`
+                `{`
+                    `"target" : "uid",`
+                    `"source" : "userName"`
+                `},`
+                `{`
+                    `"target" : "mail",`
+                    `"source" : "mail"`
+                `},`
+                `{`
+                    `"target" : "telephoneNumber",`
+                    `"source" : "telephoneNumber",`
+                    `"condition" : {`
+                        `"type" : "text/javascript",`
+                        `"source" : "!!object.telephoneNumber"`
+                    `}`
+                `}`
+            `],`
+            `"source" : "managed/user",`
+            `"onCreate" : {`
+                `"type" : "text/javascript",`
+                `"source" : "target.dn = 'uid=' + source.userName + ',ou=People,dc=sixgems,dc=org';"`
+            `},`
+            `"policies" : [`
+                `{`
+                    `"action" : "UPDATE",`
+                    `"situation" : "CONFIRMED"`
+                `},`
+                `{`
+                    `"action" : "LINK",`
+                    `"situation" : "FOUND"`
+                `},`
+                `{`
+                    `"action" : "CREATE",`
+                    `"situation" : "ABSENT"`
+                `},`
+                `{`
+                    `"action" : "IGNORE",`
+                    `"situation" : "AMBIGUOUS"`
+                `},`
+                `{`
+                    `"action" : "IGNORE",`
+                    `"situation" : "MISSING"`
+                `},`
+                `{`
+                    `"action" : "DELETE",`
+                    `"situation" : "SOURCE_MISSING"`
+                `},`
+                `{`
+                    `"action" : "IGNORE",`
+                    `"situation" : "UNQUALIFIED"`
+                `},`
+                `{`
+                    `"action" : "IGNORE",`
+                    `"situation" : "UNASSIGNED"`
+                `}`
+            `],`
+            `"name" : "managedUser_sourceApacheds__ACCOUNT__"`
+        `}`
+    `]`
+`}`
 
 ## Configuration of mapping per user interface
 
