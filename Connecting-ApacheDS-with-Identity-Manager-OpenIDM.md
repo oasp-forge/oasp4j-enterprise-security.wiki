@@ -28,12 +28,12 @@ Before connecting OpenIDM to ApacheDS, configure ApacheDS server and a connectio
 ![Step 8](http://fs2.directupload.net/images/150820/zfuf9kt2.jpg)
 
 7. After the mapping ApacheDS to OpenIDM is done, second mapping have to be created. Repeat Steps 3 - 6, but now with Users as a source and ApacheDS as a target. While the mapping is created, it is possible to transform attributes, if its needed
-![Step 9a](http://fs2.directupload.net/images/150813/g7optrxt.jpg)
-![Step 9](http://fs1.directupload.net/images/150813/ujlcia2a.jpg)
+![Step 9a](http://fs1.directupload.net/images/150820/rnmz9abi.jpg)
+![Step 9](http://fs1.directupload.net/images/150820/5ss2owya.jpg)
 ![Step 10](http://fs2.directupload.net/images/150807/66m3xs8u.jpg)
 
 8. When the mapping is done, synchronization have to be activeted, so any changes on the data through OpenIDM is saved to ApacheDS. To achieve it select the "Reconciliation" tab and select "Default Actions" for "Current Policy", save changes. 
-![Step 11](http://fs2.directupload.net/images/150807/ijiwdcj9.jpg)
+![Step 11](http://fs1.directupload.net/images/150820/w8xfga9s.jpg)
 
 9. It is possible to make an automaticaly reconciliation, so OpenIDM storage is automatically synchronized to ApacheDS. Select the tab "Scheduling", "Add reconciliation schedule" and select desired interval.
 ![Step 12](http://fs2.directupload.net/images/150807/yqfkgd2k.jpg)
