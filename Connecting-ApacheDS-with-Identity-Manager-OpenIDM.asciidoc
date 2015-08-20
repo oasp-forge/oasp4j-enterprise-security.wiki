@@ -198,9 +198,6 @@ image:http://fs2.directupload.net/images/150807/66m3xs8u.jpg[]
 . When the mapping is done, synchronization have to be activeted, so any changes on the data through OpenIDM is saved to ApacheDS. To achieve it select the "Reconciliation" tab and select "Default Actions" for "Current Policy", save changes. 
 image:http://fs1.directupload.net/images/150820/w8xfga9s.jpg[]
 
-. An onCreate Event Script have to be created for the OpenIDM->ApacheDS mapping. You can do it under Reconciliaton/Situational Event Scrips. Add an "onCreate" Script and fill it as followed, save afterwards:
-image:http://fs1.directupload.net/images/150820/zleznnjt.jpg[]
-
 . It is possible to make an automaticaly reconciliation, so OpenIDM storage is automatically synchronized to ApacheDS. Select for both mappings the tab "Scheduling", "Add reconciliation schedule" and select desired interval.
 image:http://fs2.directupload.net/images/150807/yqfkgd2k.jpg[]
 
