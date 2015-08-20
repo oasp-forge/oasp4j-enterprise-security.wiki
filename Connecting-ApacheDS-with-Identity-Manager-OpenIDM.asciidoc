@@ -126,33 +126,53 @@ Preconfigured **sync.json**
                         "type" : "text/javascript",
                         "source" : "!!object.telephoneNumber"
                     }
+                },
+                {
+                    "target" : "__NAME__",
+                    "source" : "",
+                    "transform" : {
+                        "type" : "text/javascript",
+                        "source" : "'uid=' +  source.userName + ',ou=People,dc=sixgems,dc=org';"
+                    }
                 }
             ],
             "source" : "managed/user",
-            "onCreate" : {
-                "type" : "text/javascript",
-                "source" : "target.dn = 'uid=' + source.userName + ',ou=People,dc=sixgems,dc=org';"
-            },
             "policies" : [
-                {
-                    "action" : "UPDATE",
-                    "situation" : "CONFIRMED"
-                },
-                {
-                    "action" : "LINK",
-                    "situation" : "FOUND"
-                },
                 {
                     "action" : "CREATE",
                     "situation" : "ABSENT"
                 },
                 {
                     "action" : "IGNORE",
+                    "situation" : "ALL_GONE"
+                },
+                {
+                    "action" : "IGNORE",
                     "situation" : "AMBIGUOUS"
+                },
+                {
+                    "action" : "UPDATE",
+                    "situation" : "CONFIRMED"
+                },
+                {
+                    "action" : "UPDATE",
+                    "situation" : "FOUND"
+                },
+                {
+                    "action" : "EXCEPTION",
+                    "situation" : "FOUND_ALREADY_LINKED"
+                },
+                {
+                    "action" : "EXCEPTION",
+                    "situation" : "LINK_ONLY"
                 },
                 {
                     "action" : "IGNORE",
                     "situation" : "MISSING"
+                },
+                {
+                    "action" : "IGNORE",
+                    "situation" : "SOURCE_IGNORED"
                 },
                 {
                     "action" : "DELETE",
@@ -160,11 +180,15 @@ Preconfigured **sync.json**
                 },
                 {
                     "action" : "IGNORE",
-                    "situation" : "UNQUALIFIED"
+                    "situation" : "TARGET_IGNORED"
                 },
                 {
                     "action" : "IGNORE",
                     "situation" : "UNASSIGNED"
+                },
+                {
+                    "action" : "IGNORE",
+                    "situation" : "UNQUALIFIED"
                 }
             ],
             "name" : "managedUser_sourceApacheds__ACCOUNT__"
