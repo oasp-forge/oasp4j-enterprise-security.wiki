@@ -176,7 +176,7 @@ Preconfigured **sync.json**
 . After the connection is created bidirectional mapping is needed. At one side a mapping from OpenIDM to ApacheDS and the other way around. To create a new Mapping select "New Mapping". 
 image:http://fs1.directupload.net/images/150807/9x6jjm5m.jpg[]
 
-. At first, select ApacheDS as a source - select ApacheDS with "Add to Mapping". As target select the OpenIDM internal user directory "user". *Select the "linked mapping"*. Then select "Create mapping" to accomplish the mapping.
+. At first, select ApacheDS as a source - select ApacheDS with "Add to Mapping". As target select the OpenIDM internal user directory "user". *Select "linked mapping"* as well. Then select "Create mapping" to accomplish the mapping.
 image:http://fs1.directupload.net/images/150807/yewv4e9r.jpg[]
 image:http://fs1.directupload.net/images/150807/d75vqexp.jpg[]
 
