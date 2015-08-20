@@ -1,10 +1,12 @@
-== Helpfull links: 
+=== Helpfull links: 
 
 * link:https://www.forgerock.com/products/identity-management/[Identity Management with OpenIDM]
 * link:https://backstage.forgerock.com/#!/downloads[Download OpenIDM]
 * link:http://openidm.forgerock.org/doc/bootstrap/install-guide/[OpenIDM Installation Guide]
 * link:http://openidm.forgerock.org/doc/bootstrap/integrators-guide/[OpenIDM Integrator Guide]
 * link:http://docs.forgerock.org/en/openidm/2.0.2/integrators-guide/OpenIDM-Integrators-Guide/chap-synchronization.html[OpenIDM Mapping Chapter]
+
+== Creation of connection to ApacheDS
 
 Before connecting OpenIDM to ApacheDS, configure ApacheDS server and a connection, start the server. Since the ApacheDS server is running and OpenIDM is installed a connection between ApacheDS and OpenIDM have to be created. It is possible to configure OpenIDM per config files, but also with the user interface. In this guide you can find the instruction how to create a connection per user interface and how to configure mappings both per user interface and configuration files.
 
