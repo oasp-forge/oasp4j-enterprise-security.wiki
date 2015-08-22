@@ -1,7 +1,7 @@
 ### Helpfull Links: 
 * [ApacheDS Users Guide](https://directory.apache.org/studio/users-guide.html)
 * [LDAP for Rocket Scientists](http://www.zytrax.com/books/ldap/)
-* [Ldap Attributes and ObjectClasses](http://www.zytrax.com/books/ldap/ape/)
+* [LDAP Attributes and ObjectClasses](http://www.zytrax.com/books/ldap/ape/)
 
 After ApacheDS is installed follow following steps: 
 
