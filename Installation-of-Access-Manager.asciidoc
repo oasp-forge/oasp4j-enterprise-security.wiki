@@ -45,9 +45,9 @@ accept the license agreement", and then click Continue.
 Policy Agent [UrlAccessAgent] password to [AnyOtherPassword], and then click Create
 Configuration to configure OpenAM.
 . When you see the Configuration Complete! dialog, click the Proceed to Login
-link, and then log in as amadmin with password password.
-After login, OpenAM should direct you to the console at http://openam.
-example.com:8080/openam/task/Home and then to the Common Tasks tab.
+link, and then log in as amAdmin with password password.
+After login, OpenAM should direct you to the console at http://openam.example.com:8080/openam/task/Home 
+and then to the Common Tasks tab.
 
 ==== (Optional) Step 4: Installation of ClientSDK
 
