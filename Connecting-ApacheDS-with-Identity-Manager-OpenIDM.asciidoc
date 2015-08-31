@@ -235,3 +235,4 @@ Documentation: link:https://directory.apache.org/studio/users-guide/schema_edito
 
 After the _ObjectClass InetUser_ is added like on the screenshot below, add the _ObjectClass InetUser_ and an _Attribute inetUserStatus_ with *active* or *inactive* to the users.
 image:http://fs2.directupload.net/images/150831/dx3gdjqe.jpg[ObjectClass inetUser]
+image:http://fs2.directupload.net/images/150831/estp3w6e.jpg[Add ObjectClasses to User]
