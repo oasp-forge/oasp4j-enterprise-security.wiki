@@ -243,5 +243,5 @@ image:http://fs1.directupload.net/images/150831/tnbqx6xx.jpg[Mapping with new At
 
 Now it is possible to activate and deactivate user with the OpenIDM User Management User Interface:
 image:http://fs1.directupload.net/images/150831/k4kt7ppt.jpg[Activate / Deactivate User Interface]
-
-. The last step is to create or to assure the mapping in OpenAM.
+. The last step is to create or to assure the mapping in OpenAM. For that go to the path Zugriffsteuerung -> Select realm -> Data Stores -> ApacheDS. Scroll down and assure this mapping for the Attribute.
+image:http://fs2.directupload.net/images/150831/mit2uw4e.jpg[OpenAM Mapping]
