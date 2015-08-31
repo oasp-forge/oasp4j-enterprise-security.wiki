@@ -233,3 +233,5 @@ For activation / deactivation of user accounts three steps should be done. LDAP 
 Documentation: link:https://lists.openshift.redhat.com/docs/manuals/dir-server/8.1/schema/inetUser.html[inetUser]
 Documentation: link:https://directory.apache.org/studio/users-guide/schema_editor/tasks_creating_new_object_class.html[creating a new ObjectClass in ApacheDS]
 
+After the _ObjectClass InetUser_ is added like on the screenshot below, add the _ObjectClass InetUser_ and an _Attribute inetUserStatus_ with *active* or *inactive* to the users.
+image:http://fs2.directupload.net/images/150831/dx3gdjqe.jpg[ObjectClass inetUser]
