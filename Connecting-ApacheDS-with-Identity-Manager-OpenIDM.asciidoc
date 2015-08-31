@@ -249,3 +249,4 @@ image:http://fs2.directupload.net/images/150831/mit2uw4e.jpg[OpenAM Mapping]
 --
 
 === Configuration of groups and roles
+//todo
