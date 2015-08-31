@@ -230,8 +230,8 @@ image:http://fs2.directupload.net/images/150807/yqfkgd2k.jpg[]
 === Activate / Deactivate a User Account
 For activation / deactivation of user accounts three steps should be done. LDAP Model by identity provider should be adjusted, OpenIDM and OpenAM Mapping should be also created. In the standard LDAP Schema of ApacheDS as identitity provider there is no defenition of _ObjectClass inetUser_, so this ObjectClass should be added to the Schema you use.
 
-. Documentation: link:https://lists.openshift.redhat.com/docs/manuals/dir-server/8.1/schema/inetUser.html[inetUser]
-. Documentation: link:https://directory.apache.org/studio/users-guide/schema_editor/tasks_creating_new_object_class.html[creating a new ObjectClass in ApacheDS]
+* Documentation: link:https://lists.openshift.redhat.com/docs/manuals/dir-server/8.1/schema/inetUser.html[inetUser]
+* Documentation: link:https://directory.apache.org/studio/users-guide/schema_editor/tasks_creating_new_object_class.html[creating a new ObjectClass in ApacheDS]
 
 After the _ObjectClass InetUser_ is added like on the screenshot below, add the _ObjectClass InetUser_ and an _Attribute inetUserStatus_ with *active* or *inactive* to the users.
 image:http://fs2.directupload.net/images/150831/dx3gdjqe.jpg[ObjectClass inetUser]
