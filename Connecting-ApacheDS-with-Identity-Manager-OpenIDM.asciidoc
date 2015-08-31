@@ -226,3 +226,6 @@ image:http://fs1.directupload.net/images/150820/w8xfga9s.jpg[]
 image:http://fs2.directupload.net/images/150807/yqfkgd2k.jpg[]
 
 . After executing the reconciliation, OpenIDM and ApacheDS is synchronized. If there are some changes in userdata in ApacheDS, OpenIDM synchronizes automaticaly.
+
+=== Activate / Deactivate a User Account
+//todo
