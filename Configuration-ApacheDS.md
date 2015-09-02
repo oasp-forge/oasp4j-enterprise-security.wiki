@@ -29,6 +29,15 @@ After ApacheDS is installed follow following steps:
 2) Use existing entry as template "dc=sixgems,dc=org"
 3) Click "domain" > Remove, then select "organizationalUnit" > Add
 4) Add "ou=[your organizational unit's name]," before the "dc=sixgems,dc=org" > Next > Finish
+
+.Optional Title
+[NOTE]
+===============================
+*NOTE* Block
+
+Use: multi-paragraph notes.
+===============================
+
 ![Step 9](http://fs1.directupload.net/images/150804/2dfr7svv.jpg)
 ![Step 10](http://fs1.directupload.net/images/150804/8bqup6xp.jpg)
 
