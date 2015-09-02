@@ -25,17 +25,12 @@ After ApacheDS is installed follow following steps:
 ![Step 8](http://fs1.directupload.net/images/150804/zuneafez.jpg)
 
 7. To adjust the LDAP Structure select your DN and update attributes, etc.
-1) Right-click "dc=sixgems,dc=org" > New > New Context Entry
-2) Use existing entry as template "dc=sixgems,dc=org"
-3) Click "domain" > Remove, then select "organizationalUnit" > Add
-4) Add "ou=[your organizational unit's name]," before the "dc=sixgems,dc=org" > Next > Finish
-
-.Optional Title
 [NOTE]
 ===============================
-*NOTE* Block
-
-Use: multi-paragraph notes.
+* Right-click "dc=sixgems,dc=org" > New > New Context Entry
+* Use existing entry as template "dc=sixgems,dc=org"
+* Click "domain" > Remove, then select "organizationalUnit" > Add
+* Add "ou=[your organizational unit's name]," before the "dc=sixgems,dc=org" > Next > Finish
 ===============================
 
 ![Step 9](http://fs1.directupload.net/images/150804/2dfr7svv.jpg)
