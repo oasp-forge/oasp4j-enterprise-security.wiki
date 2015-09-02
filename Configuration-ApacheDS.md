@@ -30,7 +30,7 @@ After ApacheDS is installed follow following steps:
 * Right-click "dc=sixgems,dc=org" > New > New Context Entry
 * Use existing entry as template "dc=sixgems,dc=org"
 * Click "domain" > Remove, then select "organizationalUnit" > Add
-* Add "ou=[your organizational unit's name]," before the "dc=sixgems,dc=org" > Next > Finish
+* Add "ou=![your organizational unit's name]," before the "dc=sixgems,dc=org" > Next > Finish
 ===============================
 
 ![Step 9](http://fs1.directupload.net/images/150804/2dfr7svv.jpg)
