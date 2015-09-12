@@ -9,7 +9,7 @@
 3. Run the _../openidm/startup.bat_ File to start OpenIDM
 
 If OpenIDM runs, you can access the Dashboard for 
-### admins: ...:8443/admin 
+### admins: ...:8443/admin (By default, OpenIDM listens for HTTP and HTTPS connections on ports 8080 and 8443, respectively. To change the default port, edit the ../openidm/conf/boot/boot.properties)
   initial credentials: 
 * username: openidm-admin 
 * pw: openidm-admin
