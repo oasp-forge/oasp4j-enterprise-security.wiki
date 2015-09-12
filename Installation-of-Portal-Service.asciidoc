@@ -1,3 +1,15 @@
 == Installation of Portal Service
 
 This page documents the installation of the central service gateway and reverse proxy, hereafter referred to as the portal.
+
+== Step 1: Set up a new Container
+
+== Step 2: Install the JavaEE Policy Agent
+
+== Step 3: Set up filters
+
+== Step 4: Deploy Portal
+
+== Step 5: Integrate with OpenAM
+
+== Step 6: Set up routes
