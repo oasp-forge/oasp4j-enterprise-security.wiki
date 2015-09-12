@@ -2,14 +2,30 @@
 
 This page documents the installation of the central service gateway and reverse proxy, hereafter referred to as the portal.
 
-== Step 1: Set up a new Container
+=== Step 1: Set up a new container
 
-== Step 2: Install the JavaEE Policy Agent
+First, set up a new servlet container, preferably tomcat 7.0.x. Only setting up a new CATALINA_BASE and reusing an existing CATALINA_HOME might lead to issues in combination with the Policy Agent, so it is recommended to set up a new instance of tomcat.
 
-== Step 3: Set up filters
+=== Step 2: Install the JavaEE Policy Agent
 
-== Step 4: Deploy Portal
+For this step, an instance of OpenAM has to be running already.
 
-== Step 5: Integrate with OpenAM
+==== Step 2.1 Set up the Agent in OpenAM
 
-== Step 6: Set up routes
+In the OpenAM web console, navigate to Access Control > Top Level Realm > Agents > J2EE and create a new profile with https://backstage.forgerock.com/#!/docs/openam/12.0.0/admin-guide/chap-agents#create-agent-profiles[this guide].
+
+==== Step 2.1 Define a Policy in OpenAM
+
+To make the Policy Agent actually do anything, a policy must be in place.
+In the OpenAM web console, navigate to Access Control > Top Level Realm > Policies to open the Policy Editor.
+Create a policy using https://backstage.forgerock.com/#!/docs/openam/12.0.0/admin-guide/chap-authz-policy#configure-authz-apps[this guide].
+
+==== Step 2.3 Install the Policy Agent
+
+Follow https://backstage.forgerock.com/#!/docs/openam-policy-agents/3.5.0/jee-users-guide/chap-apache-tomcat[this guide] to install the Policy Agent.
+
+=== Step 3: Deploy Portal
+
+=== Step 4: Integrate with OpenAM
+
+=== Step 5: Set up routes
