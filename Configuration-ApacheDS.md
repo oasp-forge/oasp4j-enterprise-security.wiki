@@ -31,7 +31,13 @@ After ApacheDS is installed follow following steps:
 * Click "domain" > Remove, then select "organizationalUnit" > Add
 * Add "ou=[your organizational unit's name]," before the "dc=sixgems,dc=org" > Next > Finish
 
+Structure of "dc=sixgems,dc=org".
 ![Step 9](http://fs1.directupload.net/images/150804/2dfr7svv.jpg)
+
+Structure of "ou=People,dc=sixgems,dc=org" organisational unit. Do not forget to delete "domain"-objectClass, otherwise you will get an error notification.
+//hier Screenshot
+
+Structure of your user. 
 ![Step 10](http://fs1.directupload.net/images/150804/8bqup6xp.jpg)
 
 8. For uploading an *.ldif file the structure of your configured DN have to be the same as the structure of the *.ldif file. [More Infos](https://directory.apache.org/apacheds/basic-ug/2.1.1-adding-entries.html).
