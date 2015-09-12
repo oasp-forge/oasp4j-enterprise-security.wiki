@@ -234,7 +234,7 @@ For activation / deactivation of user accounts three steps should be done. LDAP 
 * Documentation: link:https://directory.apache.org/studio/users-guide/schema_editor/tasks_creating_new_object_class.html[creating a new ObjectClass in ApacheDS]
 --
 --
-. After the _ObjectClass InetUser_ is added to ApacheDS schema like it is done on the screenshot below add the _ObjectClass InetUser_ to _ou=schema_ and an _Attribute inetUserStatus_ with *active* or *inactive* to the users. If more information is needed, how to create the _Object Class InetUser_, read linked documentations above.
+. After the _ObjectClass InetUser_ is added to ApacheDS ou=schema like it is done on the screenshot below add the _ObjectClass InetUser_ and an _Attribute inetUserStatus_ with *active* or *inactive* to the users. If more information is needed, how to create the _Object Class InetUser_, read linked documentations above.
 image:http://fs2.directupload.net/images/150912/metcksw9.jpg[ObjectClass inetUser]
 image:http://fs2.directupload.net/images/150831/estp3w6e.jpg[Add ObjectClasses to User]
 
