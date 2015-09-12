@@ -35,7 +35,7 @@ Structure of "dc=sixgems,dc=org".
 ![Step 9](http://fs1.directupload.net/images/150804/2dfr7svv.jpg)
 
 Structure of "ou=People,dc=sixgems,dc=org" organisational unit. Do not forget to delete "domain"-objectClass, otherwise you will get an error notification.
-//hier Screenshot
+![Step 9a](http://fs1.directupload.net/images/150912/xeqjatwk.jpg)
 
 Structure of your user. 
 ![Step 10](http://fs1.directupload.net/images/150804/8bqup6xp.jpg)
