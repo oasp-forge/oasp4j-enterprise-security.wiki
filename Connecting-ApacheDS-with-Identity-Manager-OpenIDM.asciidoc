@@ -14,7 +14,9 @@ Before connecting OpenIDM to ApacheDS, configure ApacheDS server and a connectio
 image:http://fs2.directupload.net/images/150807/uyr5g8nz.jpg[]
 image:http://fs1.directupload.net/images/150807/a87q5eb4.jpg[]
 
-. After all required data is entered, validate connection with correspondning button on the page bellow. Then select "Add ObjectType" for selecting LDAP Attributes with "Add Property". Do not delete preselected __NAME__ (DN of each Person) and __PASSWORD__ attributes. After all required attributes are added, save your changes with "Save ObjectType and Close" on the page below. Click "Add" to create the configured connection.
+. After all required data is entered, validate connection with correspondning button on the page bellow. 
+*Do not delete preselected __NAME__ (DN of each Person) and __PASSWORD__ attributes.*
+Then select "Add ObjectType" for selecting LDAP Attributes with "Add Property". After all required attributes are added, save your changes with "Save ObjectType and Close" on the page below. Click "Add" to create the configured connection.
 image:http://fs2.directupload.net/images/150820/w4u4idsa.jpg[]
 
 === Configuration of mapping per configuration file
