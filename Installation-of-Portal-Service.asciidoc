@@ -24,8 +24,14 @@ Create a policy using https://backstage.forgerock.com/#!/docs/openam/12.0.0/admi
 
 Follow https://backstage.forgerock.com/#!/docs/openam-policy-agents/3.5.0/jee-users-guide/chap-apache-tomcat[this guide] to install the Policy Agent.
 
-=== Step 3: Deploy Portal
+=== Step 3: Deploy portal
+
+(Build the portal)
+
+The portal must run on the root path of the server. To achieve that, delete (or rename) the ROOT folder from the tomcat webapps directory. Rename the portalService war file to ROOT.war and copy it to the webapps directory.
 
 === Step 4: Integrate with OpenAM
+
+Follow https://backstage.forgerock.com/#!/docs/openam/12.0.0/dev-guide/chap-jdk[this guide] to generate the AMConfig.properties file. After completing the steps in this guide, the file can be found in the $HOME/OpenAMClient directory.
 
 === Step 5: Set up routes
