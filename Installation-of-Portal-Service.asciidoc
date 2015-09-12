@@ -38,7 +38,7 @@ Follow https://backstage.forgerock.com/#!/docs/openam/12.0.0/dev-guide/chap-jdk[
 
 Finally, the portal must know the applications it serves as a proxy for. This is configured in the application.yml file, that should be in the tomcat's ./lib/ folder and look like this
 
-+
+----
 security:
   basic:
     enabled: false
@@ -56,4 +56,4 @@ openam:
     attributes:
       groupsAttribute: objectClass
       additionalAttributes: mail,employeeNumber,postalAddress
-+
+----
