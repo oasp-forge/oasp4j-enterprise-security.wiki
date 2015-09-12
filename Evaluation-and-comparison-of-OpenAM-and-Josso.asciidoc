@@ -35,7 +35,7 @@ Open AM is pretty easy to set up, just by following the http://docs.forgerock.or
 A raw sketch of a standard setup goes as following:
 
 * Set up Java Environment.
-* Set max filedescriptors per user to >= 64k (for embedded OpenDJ).
+* Set max file descriptors per user to >= 64k (for embedded OpenDJ).
 * Set up external identity repository (or use embedded OpenDJ). (*)
 * Set up external configuration data store (or use embedded OpenDJ).
 * Download OpenAM software.
