@@ -4,6 +4,7 @@
 ** link:Installation-and-Configuration-of-OpenDJ[OpenDJ]
 ** link:Installation-and-Configuration-of-ApacheDS[ApacheDS]
 ** link:Installation-of-Identity-Manager-OpenIDM[OpenIDM]
+** link:Installation-of-Portal-Service[Portal]
 * link:guide-configuration[Configuration]
 ** link:Configuration-ApacheDS[Configuration ApacheDS]
 * link:guide-integration[Integration]
