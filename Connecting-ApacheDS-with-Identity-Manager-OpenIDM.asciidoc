@@ -269,6 +269,8 @@ if (!object.accountStatus) {
     object.accountStatus = 'inactive';
 }
 ----
+Modified scripts should always go into `%openidm/script/x.js`, they can be accessed by just writing `x.js`.
+
 --
 === Configuration of groups and roles
 . To enable a user to access applications, it is necessary to link roles to users. For that groups and roles have to be modeled in ApacheDS. A group for general roles (are valid for all applications) and a group per applications have to be created like in pictures below. At least one user per role have to be linked!
