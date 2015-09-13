@@ -254,6 +254,6 @@ image:http://fs2.directupload.net/images/150831/mit2uw4e.jpg[OpenAM Mapping]
 
 === Configuration of groups and roles
 . To enable a user to access applications, it is necessary to link roles to users. For that groups and roles have to be modeled in ApacheDS. A group for general roles (are valid for all applications) and a group per applications have to be created like in pictures below. At least one user per role have to be linked!
-image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/21.JPG[]
-image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/22.JPG[]
-image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/23.JPG[]
+. image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/21.JPG[]
+. image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/22.JPG[]
+. image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/23.JPG[]
