@@ -253,10 +253,26 @@ image:http://fs1.directupload.net/images/150831/k4kt7ppt.jpg[Activate / Deactiva
 . The last step is to create or to assure the mapping in OpenAM. For that go to the path Zugriffsteuerung -> Select realm -> Data Stores -> ApacheDS. Scroll down and assure this mapping for the Attribute.
 image:http://fs2.directupload.net/images/150831/mit2uw4e.jpg[OpenAM Mapping]
 
-Put your scripts in..
-....
-$openidm/bin/defaults/script/
-....
+To assure, that new external users have to be activated by the administrator, we change their
+initial account status to `inactive`, by applying some changes to the script, which is bound to the `onCreate` event (ui/onCreate-user-set-default-fields.js -> %openidm/bin/defaults/script/ui/onCreate-user-set-default-fields.js):
+
+[source,js]
+----
+if (!object.accountStatus) {
+    object.accountStatus = 'active';
+}
+----
+to
+[source,js]
+----
+if (!object.accountStatus) {
+    object.accountStatus = 'inactive';
+}
+----
+--
+
+Prevent name clashes for external user
+
 
 --
 
