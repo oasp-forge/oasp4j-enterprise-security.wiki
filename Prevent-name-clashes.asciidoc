@@ -1,5 +1,3 @@
-### Prevent name clashes for external user
-
 If you enable self registration for link:Enable-self-registration-in-OpenIDM[external users] it is necessary to ensure that there are no name clashes with internal user of another identity provider. You have to adjust the template of self regestration site and add some transformation scripts for *onCreate* and *onUpdate* events.
 
 ## Template changes of *.html file in OpenIDM
