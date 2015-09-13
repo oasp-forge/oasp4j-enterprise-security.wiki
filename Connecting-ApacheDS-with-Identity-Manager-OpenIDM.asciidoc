@@ -260,5 +260,12 @@ image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Gu
 . To see roles and groups in OpenIDM you have to do following steps (be aware in the current version of OpenIDM it is possible to see groups and roles, but you can not assign roles to user): 
 .. At first *managed groups* have to be created in OpenIDM. To create *managed groups* navigate in the admin view in OpenIDM to Ressources and click "New managed object" and create a new managed object.
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/25a.JPG[]
-.. Then update __GROUPS__ object type in the connection like in the picture below. Navigate Ressources -> Your connection -> Validate connector -> Edit ObjectType
+.. Then update __GROUP__ object type in the connection like in the picture below. Navigate Ressources -> Your connection -> Validate connector -> Edit ObjectType
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/20.JPG[]
+.. Next step is to create a groups mapping in the same way like user mapping, but in case of groups and roles we only need a mapping in one direction.
+image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/26.JPG[]
+image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/27.JPG[]
+image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/28.JPG[]
+image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/29.JPG[]
+.. After finishing all the steps above concerning groups/roles configuration you can see in the Admin Users Management View (example: https://openidm.sixgems.org:8443/openidmui) which roles is the selected user assigned
+image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/30.JPG[]
