@@ -254,6 +254,11 @@ image:http://fs2.directupload.net/images/150831/mit2uw4e.jpg[OpenAM Mapping]
 
 === Configuration of groups and roles
 . To enable a user to access applications, it is necessary to link roles to users. For that groups and roles have to be modeled in ApacheDS. A group for general roles (are valid for all applications) and a group per applications have to be created like in pictures below. At least one user per role have to be linked!
-. image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/21.JPG[]
-. image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/22.JPG[]
-. image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/23.JPG[]
+image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/21.JPG[]
+image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/22.JPG[]
+image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/23.JPG[]
+. To see roles and groups in OpenIDM you have to do following steps (be aware in the current version of OpenIDM it is possible to see groups and roles, but you can not assign roles to user): 
+.. At first *managed groups* have to be created in OpenIDM. To create *managed groups* navigate in the admin view in OpenIDM to Ressources and click "New managed object" and create a new managed object.
+image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/25a.JPG[]
+.. Then update __GROUPS__ object type in the connection like in the picture below. Navigate Ressources -> Your connection -> Validate connector -> Edit ObjectType
+image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/20.JPG[]
