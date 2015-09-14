@@ -1,5 +1,5 @@
 First of all, work through this guide:
-[Configuration of ApacheDS](https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Configuration-ApacheDS)
+link:https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Configuration-ApacheDS[Configuration of ApacheDS]
 
 From the guide above you will get some information necessary for the next steps:
 
