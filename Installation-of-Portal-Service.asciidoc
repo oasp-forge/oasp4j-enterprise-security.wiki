@@ -34,7 +34,9 @@ The portal must run on the root path of the server. To achieve that, delete (or 
 
 Follow https://backstage.forgerock.com/#!/docs/openam/12.0.0/dev-guide/chap-jdk[this guide] to generate the AMConfig.properties file. After completing the steps in this guide, the file can be found in the $HOME/OpenAMClient/ directory and has the path to the clientsdk prepended to the filename. Rename this file to AMConfig.properties and copy it to the ./lib/ folder in you tomcat installation. This is necessary for the portal to access OpenAM.
 
-=== Step 5: Set up routes
+==== Step 5: Portal Konfiguration
+
+==== Step 5.1: Set up routes
 
 Finally, the portal must know the applications it serves as a proxy for. This is configured in the application.yml file, that should be in the tomcat's ./lib/ folder and look similar to this
 
@@ -58,6 +60,8 @@ openam:
 ----
 
 For each application a new child-node with the application name should be added under zuul.routes. The created application node must have the two properties "path" and "url". "path" specifies the Portal-URL-Extension under which the application will be available to the users. "url" specifies the URL of the targeted application (Server) to which all requests will be forwarded.
+
+==== Step 5.2: Set up additional Attributes in Json Web Token
 
 Another customizable property is the additionalAttributes-Property which allows adding several user attributes to the generated Json Web Token. The list of attributes should be comma-seperated and can contain the following attributes issued by OpenAM:
 
