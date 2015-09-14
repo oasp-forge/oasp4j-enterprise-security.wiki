@@ -25,7 +25,8 @@ After a connection to your Identity Provider is created it is possible to make t
 
 Preconfigured **sync.json**
 
-....
+[source,JSON]
+----
 {
     "mappings" : [
         {
@@ -197,7 +198,7 @@ Preconfigured **sync.json**
         }
     ]
 }
-....
+----
 
 === Configuration of mapping per user interface
 
