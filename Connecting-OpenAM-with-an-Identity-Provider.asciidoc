@@ -2,8 +2,9 @@ First of all, work through this guide:
 [Configuration of ApacheDS](https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Configuration-ApacheDS)
 
 From the guide above you will get some information necessary for the next steps:
-. Port of your LDAP
-. LDAP Partitions:
+* Port of your LDAP
+* LDAP Partitions:
+
 ----
  system: ou=system
  sixgems: dc=sixgems,dc=org
