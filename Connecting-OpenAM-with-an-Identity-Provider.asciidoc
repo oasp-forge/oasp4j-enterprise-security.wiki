@@ -6,7 +6,9 @@ From the guide above you will get some information necessary for the next steps:
 * Port of your LDAP
 * LDAP Partitions:
 ----
- system: ou=system
- sixgems: dc=sixgems,dc=org
+ system: uid=admin,ou=system (Admin Credentials)
+ sixgems: dc=sixgems,dc=org (BaseDN)
 ----
+
+
  
