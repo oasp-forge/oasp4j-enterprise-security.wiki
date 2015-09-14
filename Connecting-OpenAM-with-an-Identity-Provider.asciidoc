@@ -3,13 +3,17 @@ link:https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Configuration
 
 From the guide above you will get some information necessary for the next steps:
 
+* URI of your LDAP Server
 * Port of your LDAP
 * LDAP Partitions:
 ----
  system: uid=admin,ou=system (Admin Credentials)
  sixgems: dc=sixgems,dc=org (BaseDN)
 ----
-
+[NOTE]
+====
+This is a note!
+====
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen1.png?raw=true[]
 --
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen2.png?raw=true[]
