@@ -10,5 +10,7 @@ From the guide above you will get some information necessary for the next steps:
  sixgems: dc=sixgems,dc=org (BaseDN)
 ----
 
+image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen1.png?raw=true[]
+
 
  
