@@ -54,8 +54,19 @@ openam:
     properties:
       username: UserId
     attributes:
-      groupsAttribute: objectClass
       additionalAttributes: mail,employeeNumber,postalAddress
 ----
 
 For each application a new child-node with the application name should be added under zuul.routes. The created application node must have the two properties "path" and "url". "path" specifies the Portal-URL-Extension under which the application will be available to the users. "url" specifies the URL of the targeted application (Server) to which all requests will be forwarded.
+
+Another customizable property is the additionalAttributes-Property which allows adding several user attributes to the generated Json Web Token. The list of attributes should be comma-seperated and can contain the following attributes issued by OpenAM:
+
+* uid (unique identifier of the user)
+* mail
+* telephoneNumber
+* userPassword (hashed user-password)
+* cn (= common name; e.g. "Max Mustermann")
+* sn (= surname; e.g. "Mustermann")
+* inetUserStatus (user Status; "active" or "inactive")
+* createTimestamp (timestamp of user creation)
+* modifyTimestamp (timestamp of last user modification)
