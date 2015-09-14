@@ -57,3 +57,5 @@ openam:
       groupsAttribute: objectClass
       additionalAttributes: mail,employeeNumber,postalAddress
 ----
+
+For each application a new child-node with the application name should be added under zuul.routes. The created application node must have the two properties "path" and "url". "path" specifies the Portal-URL-Extension under which the application will be available to the users. "url" specifies the URL of the targeted application (Server) to which all requests will be forwarded.
