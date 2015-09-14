@@ -5,7 +5,6 @@ From the guide above you will get some information necessary for the next steps:
 
 * Port of your LDAP
 * LDAP Partitions:
-
 ----
  system: ou=system
  sixgems: dc=sixgems,dc=org
