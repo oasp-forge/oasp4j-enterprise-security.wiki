@@ -43,7 +43,7 @@ Change the scripts for *onCreate* and *onUpdate*:
 To learn *how to change onCreate* script see the last part of the following guide:
 link:https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Connecting-ApacheDS-with-Identity-Manager-OpenIDM#activate%E2%80%94%E2%80%8Bdeactivate-a-user-account[Activate & deactivate a user account]
 ====
-Add the following to your copy of the script of *onCreate*:
+Add the following to your copy of the script of *onCreate* and also put it as inline script for *onUpdate*:
 
 [source,js]
 ----
