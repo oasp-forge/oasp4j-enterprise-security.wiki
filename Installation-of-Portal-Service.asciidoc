@@ -26,7 +26,7 @@ Follow https://backstage.forgerock.com/#!/docs/openam-policy-agents/3.5.0/jee-us
 
 === Step 3: Deploy portal
 
-(Build the portal)
+(Optional: Build the portal)
 
 The portal must run on the root path of the server. To achieve that, delete (or rename) the ROOT folder from the tomcat webapps directory. Rename the portalService war file to ROOT.war and copy it to the webapps directory.
 
