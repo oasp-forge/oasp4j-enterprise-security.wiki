@@ -29,7 +29,7 @@ How to: For getting started you can edit the host-file of the targeted system th
 127.0.0.1	openam.sixgems.org opendj.sixgems.org
 ----
 
-Here also a FQDN for openDJ was added.
+In this example, a FQDN for openDJ was added as well.
 
 ==== Step 2: Java Environment and Web Server (Tomcat)
 
