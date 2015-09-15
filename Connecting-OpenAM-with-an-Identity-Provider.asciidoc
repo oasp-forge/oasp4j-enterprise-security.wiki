@@ -21,7 +21,7 @@ image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/
 
 [NOTE]
 ====
-We 
+The use of another FQDN for Apache DS is not mandatory, it's just easier to keep things organized this way.
 ====
 
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen3.png?raw=true[]
