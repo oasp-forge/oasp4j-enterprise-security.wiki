@@ -326,7 +326,7 @@ image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/Guide/pictur
 
 . After the mapping ApacheDS to OpenIDM is done, second mapping have to be created. Repeat Steps 1 - 4, but now with users as a source and ApacheDS as a target. While the mapping is created, it is possible to transform attributes, if its needed
 image:http://fs1.directupload.net/images/150820/rnmz9abi.jpg[]
-image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/36.JPG[]
+image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/36.jpg[]
 image:http://fs2.directupload.net/images/150807/66m3xs8u.jpg[]
 
 . When the mapping is done, synchronization have to be activeted, so any changes on the data through OpenIDM is saved to ApacheDS. To achieve it select the "Reconciliation" tab and select "Default Actions" for "Current Policy", save changes. 
