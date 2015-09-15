@@ -340,7 +340,7 @@ image:http://fs2.directupload.net/images/150807/yqfkgd2k.jpg[]
 
 . After executing the reconciliation, OpenIDM and ApacheDS is synchronized. If there are some changes in userdata in ApacheDS, OpenIDM synchronizes automaticaly.
 
-=== Activate / Deactivate a User Account
+=== Activate and Deactivate a User Account
 For activation / deactivation of user accounts three steps should be done. LDAP Model by identity provider should be adjusted (Schema Editor of ApacheDS), OpenIDM and OpenAM Mapping should be also created. In the standard LDAP Schema of ApacheDS as identitity provider there is no defenition of _ObjectClass inetUser_, so this ObjectClass should be added to the Schema you use.
 --
 * Documentation: link:https://lists.openshift.redhat.com/docs/manuals/dir-server/8.1/schema/inetUser.html[inetUser]
