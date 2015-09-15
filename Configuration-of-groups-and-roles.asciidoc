@@ -9,6 +9,7 @@ image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Gu
 .. Then update __GROUP__ object type in the connection like in the picture below. Navigate Ressources -> Your connection -> Validate connector -> Edit ObjectType
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/20.JPG[]
 .. Next step is to create a groups mapping in the same way like user mapping, but in case of groups and roles we only need a mapping in one direction.
+image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/39.JPG[]
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/26.JPG[]
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/27.JPG[]
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/28.JPG[]
