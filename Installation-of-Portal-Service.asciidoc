@@ -18,7 +18,7 @@ In the OpenAM web console, navigate to Access Control > Top Level Realm > Agents
 
 To make the Policy Agent actually do anything, a policy must be in place.
 In the OpenAM web console, navigate to Access Control > Top Level Realm > Policies to open the Policy Editor.
-Create a policy using https://backstage.forgerock.com/#!/docs/openam/12.0.0/admin-guide/chap-authz-policy#configure-authz-apps[this guide].
+Create a policy using https://backstage.forgerock.com/#!/docs/openam/12.0.0/admin-guide/chap-authz-policy#configure-policies-with-console[this guide].
 
 ==== Step 2.3 Install the Policy Agent
 
