@@ -37,7 +37,11 @@ image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/Guide/pictur
 Go to *Managed objects* -> *user*
 
 Change the scripts for *onCreate* and *onUpdate*:
+
+[NOTE]
+====
 To learn how to change *onCreate* script see the last part of the following guide:
 link:https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Connecting-ApacheDS-with-Identity-Manager-OpenIDM#activate%E2%80%94%E2%80%8Bdeactivate-a-user-account[Activate & deactivate a user account]
+====
  
 ## todo: onCreate && onUpdate for managed user
