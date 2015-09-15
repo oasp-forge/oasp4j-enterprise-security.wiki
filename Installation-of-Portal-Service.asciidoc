@@ -4,7 +4,7 @@ This page documents the installation of the central service gateway and reverse 
 
 === Step 1: Set up a new container
 
-First, set up a new servlet container, preferably tomcat 7.0.x. Only setting up a new CATALINA_BASE and reusing an existing CATALINA_HOME might lead to issues in combination with the Policy Agent, so it is recommended to set up a new instance of tomcat.
+First, set up a new servlet container, preferably tomcat 7.0.x. Only setting up a new CATALINA_BASE and reusing an existing CATALINA_HOME might lead to issues in combination with the Policy Agent. So,it is recommended to set up a new instance of tomcat.
 
 === Step 2: Install the JavaEE Policy Agent
 
