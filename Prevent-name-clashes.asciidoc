@@ -6,10 +6,13 @@ Copy following file:
 _..\openidm\ui\*default*\enduser\public\templates\user\UserRegistrationTemplate.html_
 Paste it in:
 _..\openidm\ui\*extension*\templates\user_
-Now you can adjust the template without loosing the previous version (line 16): 
+Now you can adjust the template without loosing the previous version (line 16):
+
+[source, HTML]
 ----
 <input type="text" id="userName" name="userName" placeholder="ext_username" value="ext_" data-validation-dependents="password" required autofocus/>
 ----
+
 or you can also download link:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/Guide/config/openidm/UserRegistrationTemplate.html[prefigured file here] and paste it to the path above.
 
 ## Transformation script for onCreate and onUpdate events
