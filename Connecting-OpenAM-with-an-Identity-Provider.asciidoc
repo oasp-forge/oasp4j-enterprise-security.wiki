@@ -17,6 +17,8 @@ From the guide above you will get some information necessary for the next steps:
 
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen1.png?raw=true[]
 
+'''
+
 . Enter the *name* of your new data store ->  Select *Generic LDAPv3* -> *Next*
 
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen2.png?raw=true[]
