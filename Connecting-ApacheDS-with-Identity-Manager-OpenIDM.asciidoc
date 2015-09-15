@@ -217,9 +217,7 @@ Then policies / rules for actions should be selected like on the picture below
 image:http://fs1.directupload.net/images/150820/4jasx6m7.jpg[]
 
 . For testing, whether the mapping is successful, select "Correlation" and "Reconcile now". After reconciliation is done, users from ApacheDS should be visible on the page below. Users from ApacheDS can be viewed, but they are not synchronized to OpenIDM.
-*This picture has to be replaced, since it does not represent the actual status in this situation,
-but the status with bi-directional mapping.*
-image:http://fs2.directupload.net/images/150820/zfuf9kt2.jpg[]
+image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/Guide/pictures/35.jpg[]
 
 . After the mapping ApacheDS to OpenIDM is done, second mapping have to be created. Repeat Steps 1 - 4, but now with users as a source and ApacheDS as a target. While the mapping is created, it is possible to transform attributes, if its needed
 image:http://fs1.directupload.net/images/150820/rnmz9abi.jpg[]
