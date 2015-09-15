@@ -14,7 +14,7 @@ For this step, an instance of OpenAM has to be running already.
 
 In the OpenAM web console, navigate to Access Control > Top Level Realm > Agents > J2EE and create a new profile with https://backstage.forgerock.com/#!/docs/openam/12.0.0/admin-guide/chap-agents#create-agent-profiles[this guide].
 
-==== Step 2.1 Define a Policy in OpenAM
+==== Step 2.2 Define a Policy in OpenAM
 
 To make the Policy Agent actually do anything, a policy must be in place.
 In the OpenAM web console, navigate to Access Control > Top Level Realm > Policies to open the Policy Editor.
