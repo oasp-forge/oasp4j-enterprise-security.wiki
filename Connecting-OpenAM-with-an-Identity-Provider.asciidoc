@@ -1,6 +1,11 @@
 First of all, work through this guide:
 link:https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Configuration-ApacheDS[Configuration of ApacheDS]
 
+- [*] checked
+- [x] also checked
+- [ ] not checked
+-     normal list item
+
 From the guide above you will get some information necessary for the next steps:
 
 * URI of your LDAP Server
