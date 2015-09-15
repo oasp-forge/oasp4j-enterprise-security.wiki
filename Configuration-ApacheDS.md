@@ -10,7 +10,7 @@ After ApacheDS is installed follow following steps:
 ![Step 1](http://fs2.directupload.net/images/150804/vmyv858p.jpg)
 ![Step 2](http://fs2.directupload.net/images/150804/jtzhos8l.jpg)
 
-3. After the Server is created, with doubleclick your new Server to see and adjust the config file
+3. After the Server is created, doubleclick your new Server to see and adjust the config file
 ![Step 3](http://fs1.directupload.net/images/150804/ybbxbeos.jpg)
 
 4. The "Partition"-Tab is for creating or editing partitions. [More Info](https://directory.apache.org/apacheds/basic-ug/1.4.3-adding-partition.html). 
