@@ -24,7 +24,7 @@ Create a policy using https://backstage.forgerock.com/#!/docs/openam/12.0.0/admi
 
 Follow https://backstage.forgerock.com/#!/docs/openam-policy-agents/3.5.0/jee-users-guide/chap-apache-tomcat[this guide] to install the Policy Agent.
 
-=== Step 3: Deploy portal
+=== Step 3: Deploy Portal
 
 (Optional: Build the portal)
 
