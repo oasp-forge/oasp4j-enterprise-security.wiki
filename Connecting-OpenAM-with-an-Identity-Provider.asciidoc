@@ -24,24 +24,32 @@ image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/
 +
 . Remove the *current value* from the LDAP server list ->  Add the *new value*: `LDAP-URI:LDAP Port` -> Also put your `admin credentials` and your `Base DN` in there.
 +
-
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen3.png?raw=true[]
-
++
 [NOTE]
 ====
 The use of another FQDN for Apache DS `apacheds.sixgems.org` is not mandatory, it's just easier to keep things organized this way.
 ====
-
++
 '''
-
++
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen4.png?raw=true[]
-
++
+[NOTE]
+====
+There's probably no need to change anything here, but this is important, when it comes to activation and deactivation of users, so just keep an eye on it. Also see *link to wiki article, where it is also mentioned*.
+====
++
 '''
-
++
+. Enter the `Base DN` once more here. -> *Finish*
++
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen5.png?raw=true[]
-
++
 '''
-
++
+. Go to *Subjects* -> You should see your users, which you created in Apache DS.
++
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen6.png?raw=true[]
 
 
