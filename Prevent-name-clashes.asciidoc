@@ -18,7 +18,7 @@ following scripts for *onCreate* and *onUpdate*
 
 [source, js]
 ----
-if (source.userName.substring(0,4)=='ext_') {
+if (source.userName.substring(0,4) == 'ext_') {
     source.userName;
 } else { 
     'ext_' + source.userName;
