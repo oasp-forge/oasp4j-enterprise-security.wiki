@@ -1,4 +1,4 @@
-### Helpfull links: 
+### Helpful links: 
 * [Identity Management with OpenIDM](https://www.forgerock.com/products/identity-management/)
 * [Download OpenIDM](https://backstage.forgerock.com/#!/downloads) (used Version 3.1.0)
 * [OpenIDM Installation Guide](http://openidm.forgerock.org/doc/bootstrap/install-guide/)
