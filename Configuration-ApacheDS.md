@@ -1,4 +1,4 @@
-### Helpfull Links: 
+### Helpful Links: 
 * [ApacheDS Users Guide](https://directory.apache.org/studio/users-guide.html)
 * [LDAP for Rocket Scientists](http://www.zytrax.com/books/ldap/)
 * [LDAP Attributes and ObjectClasses](http://www.zytrax.com/books/ldap/ape/)
