@@ -16,4 +16,4 @@
 *** link:Activate-and-Deactivate-a-User-Account[Activate / Deactivate of user accounts]
 *** link:Prevent-name-clashes[Prevent name clashes for external user]
 *** link:Configuration-of-groups-and-roles[Configuration of groups and roles]
-** link:Enable-self-registration-in-OpenIDM[Enable self registration in OpenIDM]
+*** link:Enable-self-registration-in-OpenIDM[Enable self registration in OpenIDM]
