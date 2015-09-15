@@ -15,9 +15,16 @@ or you can also download link:https://github.com/oasp-forge/oasp4j-enterprise-se
 ## Transformation script for onCreate and onUpdate events
 Now create in OpenIDM in *"managed user -> ApacheDS Mapping" -> Reconciliation -> Situational Scripts*
 following scripts for *onCreate* and *onUpdate*
+
+[source, js]
 ----
-if(source.userName.substring(0,4)=='ext_'){source.userName;}else{'ext_' + source.userName;}
+if (source.userName.substring(0,4)=='ext_') {
+    source.userName;
+} else { 
+    'ext_' + source.userName;
+}
 ----
+
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/Guide/pictures/31.JPG[]
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/Guide/pictures/32.JPG[]
 
