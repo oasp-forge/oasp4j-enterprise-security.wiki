@@ -18,21 +18,17 @@ From the guide above you will get some information necessary for the next steps:
 +
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen1.png?raw=true[]
 +
-'''
-+
 . Enter the *name* of your new data store ->  Select *Generic LDAPv3* -> *Next*
-
++
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen2.png?raw=true[]
-
-'''
-
++
+. Some third point
++
+image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen3.png?raw=true[]
 [NOTE]
 ====
 The use of another FQDN for Apache DS `apacheds.sixgems.org` is not mandatory, it's just easier to keep things organized this way.
 ====
-
-image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen3.png?raw=true[]
-
 '''
 
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen4.png?raw=true[]
