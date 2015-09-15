@@ -55,6 +55,14 @@ Preconfigured **sync.json**
                 {
                     "target" : "userName",
                     "source" : "uid"
+                },
+                {
+                    "target" : "ldapGroups",
+                    "source" : "ldapGroups"
+                },
+                {
+                    "target" : "accountStatus",
+                    "source" : "inetUserStatus"
                 }
             ],
             "source" : "system/apacheds/__ACCOUNT__",
@@ -95,9 +103,27 @@ Preconfigured **sync.json**
             "name" : "sourceApacheds__ACCOUNT___managedUser"
         },
         {
+            "source" : "managed/user",
+            "onCreate" : {
+                "type" : "text/javascript",
+                "source" : "if(source.userName.substring(0,4)=='ext_'){source.userName;}else{'ext_' + source.userName;}"
+            },
+            "name" : "managedUser_sourceApacheds__ACCOUNT__",
             "target" : "system/apacheds/__ACCOUNT__",
             "links" : "sourceApacheds__ACCOUNT___managedUser",
             "properties" : [
+                {
+                    "target" : "__NAME__",
+                    "source" : "",
+                    "transform" : {
+                        "type" : "text/javascript",
+                        "source" : "'uid=' +  source.userName + ',ou=People,dc=sixgems,dc=org';"
+                    }
+                },
+                {
+                    "target" : "uid",
+                    "source" : "userName"
+                },
                 {
                     "target" : "givenName",
                     "source" : "givenName"
@@ -115,10 +141,6 @@ Preconfigured **sync.json**
                     }
                 },
                 {
-                    "target" : "uid",
-                    "source" : "userName"
-                },
-                {
                     "target" : "mail",
                     "source" : "mail"
                 },
@@ -131,15 +153,30 @@ Preconfigured **sync.json**
                     }
                 },
                 {
-                    "target" : "__NAME__",
-                    "source" : "",
+                    "target" : "inetUserStatus",
+                    "source" : "accountStatus"
+                },
+                {
+                    "target" : "ldapGroups",
+                    "source" : "ldapGroups"
+                },
+                {
+                    "target" : "userPassword",
                     "transform" : {
                         "type" : "text/javascript",
-                        "source" : "'uid=' +  source.userName + ',ou=People,dc=sixgems,dc=org';"
+                        "source" : "openidm.decrypt(source);"
+                    },
+                    "source" : "password",
+                    "condition" : {
+                        "type" : "text/javascript",
+                        "source" : "object.password != null"
                     }
                 }
             ],
-            "source" : "managed/user",
+            "onUpdate" : {
+                "type" : "text/javascript",
+                "source" : "if(source.userName.substring(0,4)=='ext_'){source.userName;}else{'ext_' + source.userName;}"
+            },
             "policies" : [
                 {
                     "action" : "CREATE",
@@ -193,8 +230,76 @@ Preconfigured **sync.json**
                     "action" : "IGNORE",
                     "situation" : "UNQUALIFIED"
                 }
+            ]
+        },
+        {
+            "target" : "managed/groups",
+            "properties" : [
+                {
+                    "target" : "cn",
+                    "source" : "cn"
+                },
+                {
+                    "target" : "dn",
+                    "source" : "__NAME__"
+                }
             ],
-            "name" : "managedUser_sourceApacheds__ACCOUNT__"
+            "source" : "system/apacheds/__GROUP__",
+            "policies" : [
+                {
+                    "action" : "CREATE",
+                    "situation" : "ABSENT"
+                },
+                {
+                    "action" : "IGNORE",
+                    "situation" : "ALL_GONE"
+                },
+                {
+                    "action" : "EXCEPTION",
+                    "situation" : "AMBIGUOUS"
+                },
+                {
+                    "action" : "UPDATE",
+                    "situation" : "CONFIRMED"
+                },
+                {
+                    "action" : "UPDATE",
+                    "situation" : "FOUND"
+                },
+                {
+                    "action" : "EXCEPTION",
+                    "situation" : "FOUND_ALREADY_LINKED"
+                },
+                {
+                    "action" : "EXCEPTION",
+                    "situation" : "LINK_ONLY"
+                },
+                {
+                    "action" : "EXCEPTION",
+                    "situation" : "MISSING"
+                },
+                {
+                    "action" : "IGNORE",
+                    "situation" : "SOURCE_IGNORED"
+                },
+                {
+                    "action" : "EXCEPTION",
+                    "situation" : "SOURCE_MISSING"
+                },
+                {
+                    "action" : "IGNORE",
+                    "situation" : "TARGET_IGNORED"
+                },
+                {
+                    "action" : "EXCEPTION",
+                    "situation" : "UNASSIGNED"
+                },
+                {
+                    "action" : "DELETE",
+                    "situation" : "UNQUALIFIED"
+                }
+            ],
+            "name" : "sourceApacheds__GROUP___managedGroups"
         }
     ]
 }
