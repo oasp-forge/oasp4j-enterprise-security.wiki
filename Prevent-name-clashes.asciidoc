@@ -45,7 +45,7 @@ link:https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Connecting-Ap
 ====
 Add the following to your copy of the script of *onCreate*:
 
-[code,js]
+[source,js]
 ----
 /* "object" is the name of the actual new user */
 
