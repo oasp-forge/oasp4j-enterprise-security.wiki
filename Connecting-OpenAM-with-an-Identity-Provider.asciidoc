@@ -22,7 +22,7 @@ image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/
 +
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen2.png?raw=true[]
 +
-. Remove the *current value* from the LDAP server list ->  Add the new value: *LDAP-URI*:*LDAP Port* -> Also put your *admin credentials* and your *Base DN* in there.
+. Remove the *current value* from the LDAP server list ->  Add the *new value*: *LDAP-URI:LDAP Port* -> Also put your *admin credentials* and your *Base DN* in there.
 +
 
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen3.png?raw=true[]
