@@ -6,6 +6,7 @@ From the guide above you will get some information necessary for the next steps:
 * URI of your LDAP Server
 * Port of your LDAP
 * LDAP Partitions:
+
 ----
  system: uid=admin,ou=system (Admin Credentials)
  sixgems: dc=sixgems,dc=org (BaseDN)
@@ -13,13 +14,13 @@ From the guide above you will get some information necessary for the next steps:
 
 '''
 
-==== 1. *Data Stores* -> *New..*
-
+. *Data Stores* -> *New..*
++
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen1.png?raw=true[]
-
++
 '''
-
-==== 2. Enter the *name* of your new data store ->  Select *Generic LDAPv3* -> *Next*
++
+. Enter the *name* of your new data store ->  Select *Generic LDAPv3* -> *Next*
 
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen2.png?raw=true[]
 
