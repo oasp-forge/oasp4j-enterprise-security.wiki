@@ -48,7 +48,7 @@ image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/
 +
 '''
 +
-. Go to *Subjects* -> You should see your users, which you created in Apache DS.
+. Go to *Subjects* -> The users from Apache DS should appear here, if there are any.
 +
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen6.png?raw=true[]
 
