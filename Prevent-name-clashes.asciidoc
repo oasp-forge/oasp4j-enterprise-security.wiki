@@ -8,7 +8,7 @@ Paste it in:
 _..\openidm\ui\*extension*\templates\user_
 Now you can adjust the template without loosing the previous version (line 16):
 
-[source,HTML,numbered]
+[source,HTML]
 ----
 <input
   type="text" id="userName" name="userName"
@@ -22,7 +22,7 @@ or you can also download link:https://github.com/oasp-forge/oasp4j-enterprise-se
 Now create in OpenIDM in *"managed user -> ApacheDS Mapping" -> Reconciliation -> Situational Scripts*
 following scripts for *onCreate* and *onUpdate*
 
-[source, js]
+[source,js]
 ----
 if (source.userName.substring(0,4) == 'ext_') {
     source.userName;
