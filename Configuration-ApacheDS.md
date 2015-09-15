@@ -16,7 +16,7 @@ After ApacheDS is installed follow following steps:
 4. The "Partition"-Tab is for creating or editing partitions. [More Info](https://directory.apache.org/apacheds/basic-ug/1.4.3-adding-partition.html). 
 ![Step 4](http://fs1.directupload.net/images/150804/aaqp37hx.jpg)
 
-5. After saving your configuration of the server, start the server. 
+5. After saving your configuration(of the server), start the server. 
 ![Step 5](http://fs2.directupload.net/images/150804/33rpbnrt.jpg)
 
 6. Create a new connection. Default DN of the Server: _uid=admin, ou=system_ Password: _secret_
