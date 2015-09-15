@@ -1,11 +1,6 @@
 First of all, work through this guide:
 link:https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Configuration-ApacheDS[Configuration of ApacheDS]
 
-- [*] checked
-- [x] also checked
-- [ ] not checked
--     normal list item
-
 From the guide above you will get some information necessary for the next steps:
 
 * URI of your LDAP Server
@@ -24,6 +19,7 @@ image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/
 
 '''
 
++
 . Enter the *name* of your new data store ->  Select *Generic LDAPv3* -> *Next*
 
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/master/wiki/identityProviderToOpenAM/screen2.png?raw=true[]
