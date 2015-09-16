@@ -1,4 +1,4 @@
-=== Helpfull links: 
+== Helpfull links: 
 * OpenIDM Integrators Guide chapter: link:http://openidm.forgerock.org/doc/bootstrap/integrators-guide/#ui-overview[Overview of the Self-Service UI]
 * More information about Password handling: link:http://idmdude.com/2015/06/01/configuring-openidm-password-reset/[link]
 
