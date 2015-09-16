@@ -318,7 +318,7 @@ image:http://fs1.directupload.net/images/150807/d75vqexp.jpg[]
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/24.JPG[]
 The next step is to create a Mapping from ApacheDS Attributes to Attributes of internal OpenIDM storage, to create the mapping select "Add Property" and add all needed attributes. Save properties, after you are finished.
 image:http://fs1.directupload.net/images/150820/r73exn8y.jpg[]
-Then policies / rules for actions should be selected like on the picture below
+Then policies / rules for actions should be selected like in the picture below
 image:http://fs1.directupload.net/images/150820/4jasx6m7.jpg[]
 
 . For testing, whether the mapping is successful, select "Correlation" and "Reconcile now". After reconciliation is done, users from ApacheDS should be visible on the page below. Users from ApacheDS can be viewed, but they are not synchronized to OpenIDM.
