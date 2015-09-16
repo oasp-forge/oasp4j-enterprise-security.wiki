@@ -16,7 +16,7 @@ In this chapter a brief introduction and experiences with the installation part 
 
 [WARNING]
 ====
-OpenAM running on Tomcat 7.0.30 causes an infinite-loop. It is necessary to take another Tomcat version like e.g. 7.0.63.
+Running OpenAM on Tomcat 7.0.30 causes an infinite-loop. It is necessary to take another Tomcat version like e.g. 7.0.63.
 ====
 
 === Installation
