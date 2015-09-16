@@ -2,7 +2,12 @@ This page documents the installation of the central service gateway and reverse 
 
 === Step 1: Set up a new container
 
-First, set up a new servlet container, preferably tomcat 7.0.x. Only setting up a new CATALINA_BASE and reusing an existing CATALINA_HOME might lead to issues in combination with the Policy Agent. So,it is recommended to set up a new instance of tomcat.
+First, set up a new servlet container, preferably tomcat 7.0.x. Only setting up a new `$CATALINA_BASE` and reusing an existing `$CATALINA_HOME` might lead to issues in combination with the Policy Agent. So, it is recommended to set up a new instance of tomcat.
+
+[NOTE]
+====
+`$CATALINA_BASE` & `$CATALINA_HOME` are tomcats environment variables. See link:https://tomcat.apache.org/tomcat-7.0-doc/introduction.html[this], for more details.
+====
 
 === Step 2: Install the JavaEE Policy Agent
 
@@ -10,34 +15,35 @@ For this step, an instance of OpenAM has to be running already.
 
 ==== Step 2.1 Set up the Agent in OpenAM
 
-In the OpenAM web console, navigate to Access Control > Top Level Realm > Agents > J2EE and create a new profile with https://backstage.forgerock.com/#!/docs/openam/12.0.0/admin-guide/chap-agents#create-agent-profiles[this guide].
+In the OpenAM web console, navigate to *Access Control* -> *Top Level Realm* -> *Agents* -> *J2EE* and create a new profile with link:https://backstage.forgerock.com/#!/docs/openam/12.0.0/admin-guide/chap-agents#create-agent-profiles[this guide].
 
 ==== Step 2.2 Define a Policy in OpenAM
 
-To make the Policy Agent actually do anything, a policy must be in place.
-In the OpenAM web console, navigate to Access Control > Top Level Realm > Policies to open the Policy Editor.
-Create a policy using https://backstage.forgerock.com/#!/docs/openam/12.0.0/admin-guide/chap-authz-policy#configure-policies-with-console[this guide].
+To make the Policy Agent actually do anything, a policy has to be in place.
+In the OpenAM web console, navigate to *Access Control* -> *Top Level Realm* -> *Policies* to open the *Policy Editor*.
+Create a policy using link:https://backstage.forgerock.com/#!/docs/openam/12.0.0/admin-guide/chap-authz-policy#configure-policies-with-console[this guide].
 
 ==== Step 2.3 Install the Policy Agent
 
-Follow https://backstage.forgerock.com/#!/docs/openam-policy-agents/3.5.0/jee-users-guide/chap-apache-tomcat[this guide] to install the Policy Agent.
+Follow link:https://backstage.forgerock.com/#!/docs/openam-policy-agents/3.5.0/jee-users-guide/chap-apache-tomcat[this guide] to install the Policy Agent.
 
 === Step 3: Deploy Portal
 
 (Optional: Build the portal)
 
-The portal must run on the root path of the server. To achieve that, delete (or rename) the ROOT folder from the tomcat webapps directory. Rename the portalService war file to ROOT.war and copy it to the webapps directory.
+The portal has to be run on the root path of the server. To achieve that, delete (or rename) the `/ROOT` folder from the tomcat `/webapps` directory. Rename the portal service .war file to `ROOT.war` and copy it to the `/webapps` directory.
 
 === Step 4: Integrate with OpenAM
 
-Follow https://backstage.forgerock.com/#!/docs/openam/12.0.0/dev-guide/chap-jdk[this guide] to generate the AMConfig.properties file. After completing the steps in this guide, the file can be found in the $HOME/OpenAMClient/ directory and has the path to the clientsdk prepended to the filename. Rename this file to AMConfig.properties and copy it to the ./lib/ folder in you tomcat installation. This is necessary for the portal to access OpenAM.
+Follow link:https://backstage.forgerock.com/#!/docs/openam/12.0.0/dev-guide/chap-jdk[this guide] to generate the `AMConfig.properties` file. After completing the steps in this guide, the file can be found in the `$HOME/OpenAMClient/` directory and has the path to the clientsdk prepended to the filename. Rename this file to `AMConfig.properties` and copy it to the `/lib` folder of your tomcat installation. This is necessary for the portal to access OpenAM.
 
 === Step 5: Portal Configuration
 
 ==== Step 5.1: Set up routes
 
-Finally, the portal must know the applications it serves as a proxy for. This is configured in the application.yml file, that should be in the tomcat's ./lib/ folder and look similar to this
+Finally, the portal has to know the applications it serves as a proxy for. This is configured in the `application.yml` file, that should be in the tomcat's `/lib` folder and look similar to this:
 
+[source,YAML]
 ----
 security:
   basic:
@@ -57,18 +63,18 @@ openam:
       additionalAttributes: mail,employeeNumber,postalAddress
 ----
 
-For each application a new child-node with the application name should be added under zuul.routes. The created application node must have the two properties "path" and "url". "path" specifies the Portal-URL-Extension under which the application will be available to the users. "url" specifies the URL of the targeted application (Server) to which all requests will be forwarded.
+For each application a new child-node with the application name should be added under `zuul.routes`. The created application node must have the two properties `*path*` and `*url*`. `*path*` specifies the Portal-URL-Extension under which the application will be available to the users. `*url*` specifies the URL of the targeted application (server) to which all requests will be forwarded.
 
-==== Step 5.2: Set up additional Attributes in Json Web Token
+==== Step 5.2: Set up additional Attributes in JSON Web Token (JWT)
 
-Another customizable property is the additionalAttributes-Property which allows adding several user attributes to the generated Json Web Token. The list of attributes should be comma-seperated and can contain the following attributes issued by OpenAM:
+Another customizable property is the `additionalAttributes`-Property which allows adding several user attributes to the generated JSON Web Token. The list of attributes should be comma seperated values and can contain the following attributes issued by OpenAM:
 
-* uid (unique identifier of the user)
-* mail
-* telephoneNumber
-* userPassword (hashed user-password)
-* cn (= common name; e.g. "Max Mustermann")
-* sn (= surname; e.g. "Mustermann")
-* inetUserStatus (user Status; "active" or "inactive")
-* createTimestamp (timestamp of user creation)
-* modifyTimestamp (timestamp of last user modification)
+* `uid` (unique identifier of the user)
+* `mail`
+* `telephoneNumber`
+* `userPassword` (hashed user-password)
+* `cn` (= common name; e.g. "Max Mustermann")
+* `sn` (= surname; e.g. "Mustermann")
+* `inetUserStatus` (user Status; "active" or "inactive")
+* `createTimestamp` (timestamp of user creation)
+* `modifyTimestamp` (timestamp of last user modification)
