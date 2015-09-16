@@ -1,4 +1,4 @@
-=== Helpfull links: 
+=== Helpful links: 
 
 * link:https://www.forgerock.com/products/identity-management/[Identity Management with OpenIDM]
 * link:https://backstage.forgerock.com/#!/downloads[Download OpenIDM]
@@ -6,11 +6,22 @@
 * link:http://openidm.forgerock.org/doc/bootstrap/integrators-guide/[OpenIDM Integrator Guide]
 * link:http://docs.forgerock.org/en/openidm/2.0.2/integrators-guide/OpenIDM-Integrators-Guide/chap-synchronization.html[OpenIDM Mapping Chapter]
 
-== Creation of connection to ApacheDS
+== Connect with ApacheDS
 
-Before connecting OpenIDM to ApacheDS, configure ApacheDS server and a connection, start the server. Since the ApacheDS server is running and OpenIDM is installed a connection between ApacheDS and OpenIDM has to be created. It is possible to configure OpenIDM per config files, but also with the user interface. In this guide you can find the instruction how to create a connection per user interface and how to configure mappings both per user interface and configuration files.
+Before connecting OpenIDM to ApacheDS, configure the ApacheDS server and a connection then start the server. Since the ApacheDS server is running and OpenIDM is installed a connection between ApacheDS and OpenIDM has to be created. OpenIDM can be configured either via the user interface or via config files. This guide contains the necessary instructions to establish a connection and to do mappings.
 
-. Create a connection to your LDAP provider with "New connector". Select Connection Type as "Ldap connection", Ldap Type as "Generic Ldap Configuration" and your Base DN in Base context field. Connection name can only be  numeric.
+. Create a connection to your LDAP provider with "New connector". 
+
+Select the following:
+* connection type -> *LDAP connection*
+* LDAP type -> *Generic LDAP Configuration*
+* base context -> Your *Base DN*
+
+[NOTE]
+====
+Connector names should only contain alphanumeric characters.
+====
+
 image:http://fs2.directupload.net/images/150807/uyr5g8nz.jpg[]
 image:http://fs1.directupload.net/images/150807/a87q5eb4.jpg[]
 
