@@ -17,6 +17,6 @@
 ** link:Prevent-name-clashes[Prevent name clashes for external users]
 ** link:Configuration-of-groups-and-roles[Configuration of groups and roles]
 ** link:Enable-self-registration-in-OpenIDM[Enable self-registration in OpenIDM]
-*** link:Self-Registration[Self Registration]
+*** link:Enable-self-registration-in-OpenIDM#Self-Registration[Self Registration]
 *** E-Mail notifications for password reset
 *** Change UI Design and UI Path
