@@ -8,7 +8,7 @@
 * link:guide-configuration[Configuration]
 ** link:Configuration-ApacheDS[Configuration ApacheDS]
 * link:guide-integration[Integration]
-** link:Connecting-OpenAM-with-an-Identity-Provider[Identity provider <-> OpenAM]
+** link:Connecting-OpenAM-with-an-Identity-Provider[Identity provider to OpenAM]
 ** link:Connecting-ApacheDS-with-Identity-Manager-OpenIDM[Identity provider to OpenIDM]
 *** link:Connecting-ApacheDS-with-Identity-Manager-OpenIDM#creation-of-connection-to-apacheds[Connect OpenIDM to ApacheDS]
 *** link:Connecting-ApacheDS-with-Identity-Manager-OpenIDM#configuration-of-mapping-per-configuration-file[Configuration of mapping via config file]
