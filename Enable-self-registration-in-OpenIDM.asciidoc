@@ -17,7 +17,7 @@ You can change preselected security questions at _../openidm/conf/ui-secquestion
 Now users can make a self registration for the System and can access it at _..:8443/openidmui/index.html#login/_,  and change their password with a security question, if it is forgotten.
 image:http://fs2.directupload.net/images/150812/cskq48r2.jpg[Self Registration]
 
-== Set-up E-Mail notifications password reset
+== Set-up E-Mail notifications for password reset
 To set-up email notifications for enforcing the user to change his password after a period of time, follow the link:https://backstage.forgerock.com/#!/docs/openidm/3.0.0/integrators-guide/chap-workflow#use-case-6[link][Forgerock guide]
 Forgerock guide make a description which files have to be edited, please edit files as described, but consider that you have to copy these files from ..\openidm\samples\usecase\usecase6 to and edit them if needed
 * ..\openidm\conf\external.email.json
@@ -26,5 +26,6 @@ Forgerock guide make a description which files have to be edited, please edit fi
 * ..\openidm\script\passwordchange.js
 * ..\openidm\workflows\passwordChangeReminder.bpmn20.xml (!not mentioned in the forgerock guide)
 
+== Change UI Design and UI Path
 * The UI Path for users can be changed under _../openidm/conf/ui.context-enduser.json_. Change the setting as followed `"urlContextRoot" : "/desiredurl"`. More Infos: link:http://openidm.forgerock.org/doc/bootstrap/integrators-guide/#ui-path[Integrators Guide: UI Path].
 * The UI Design of User Login Page can be changed under _../openidm/openidm/conf/ui-themeconfig.json_. More Infos: link:http://openidm.forgerock.org/doc/bootstrap/integrators-guide/#ui-customizing[Integrators Guide UI-Customizing]
