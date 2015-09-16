@@ -1,5 +1,3 @@
-== Installation of Portal Service
-
 This page documents the installation of the central service gateway and reverse proxy, hereafter referred to as the portal.
 
 === Step 1: Set up a new container
