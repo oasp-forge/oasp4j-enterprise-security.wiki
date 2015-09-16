@@ -18,5 +18,5 @@
 ** link:Configuration-of-groups-and-roles[Configuration of groups and roles]
 ** link:Enable-self-registration-in-OpenIDM[Enable self-registration in OpenIDM]
 *** link:Enable-self-registration-in-OpenIDM#Self-Registration[Self Registration]
-*** link:Enable-self-registration-in-OpenIDM#EMail-notifications-for-password-reset[E-Mail notifications for password reset]
+*** link:Enable-self-registration-in-OpenIDM#E-Mail-notifications-for-password-reset[E-Mail notifications for password reset]
 *** Change UI Design and UI Path
