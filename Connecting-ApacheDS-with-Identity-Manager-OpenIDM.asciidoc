@@ -36,6 +36,7 @@ Then select *Add ObjectType*. Add new LDAP attributes with *Add Property*. After
 [NOTE]
 ====
 Handle all properties like `uid`, which can be seen in the picture. 
+
 * *Property Name/ Native Name* -> property name (case-sensitive)
 * *Type/ Native Type* -> string
 * *Required* -> `false`
