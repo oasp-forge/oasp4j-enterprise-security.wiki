@@ -11,11 +11,11 @@ After ApacheDS is installed use the following steps:
 ====
 `$ApacheDirectoryStudio` is an alias for the folder, where your ApacheDS is located.
 ====
-. Create a new ApacheDS server
+. Create a new ApacheDS server.
 image:http://fs2.directupload.net/images/150804/vmyv858p.jpg[]
 image:http://fs2.directupload.net/images/150804/jtzhos8l.jpg[]
 +
-. After the server is created, doubleclick your new server to see and adjust the config file
+. After the server is created, doubleclick your new server to see and adjust the config file.
 image:http://fs1.directupload.net/images/150804/ybbxbeos.jpg[]
 +
 . The *Partition* tab is for creating or editing partitions. See this for link:https://directory.apache.org/apacheds/basic-ug/1.4.3-adding-partition.html[more info] on the topic. 
@@ -26,7 +26,7 @@ image:http://fs2.directupload.net/images/150804/33rpbnrt.jpg[]
 +
 . Create a new connection:
 +
- Default *DN* of the server: `uid=admin,ou=system`, password: `secret`
+Default *DN* of the server: `uid=admin,ou=system`, password: `secret`
 +
 image:http://fs1.directupload.net/images/150804/nqwoxziv.jpg[]
 image:http://fs1.directupload.net/images/150804/bch8mgsv.jpg[]
