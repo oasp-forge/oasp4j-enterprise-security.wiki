@@ -11,7 +11,10 @@ First, set up a new servlet container, preferably tomcat 7.0.x. Only setting up 
 
 === Step 2: Install the JavaEE Policy Agent
 
-For this step, an instance of OpenAM has to be running.
+[NOTE]
+====
+For this step an instance of OpenAM has to be running.
+====
 
 ==== Step 2.1 Set up the Agent in OpenAM
 
