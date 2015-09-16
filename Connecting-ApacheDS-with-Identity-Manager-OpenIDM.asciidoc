@@ -13,6 +13,7 @@ Before connecting OpenIDM to ApacheDS, configure the ApacheDS server and a conne
 . Create a connection to your LDAP provider with "New connector". 
 
 Select the following:
+
 * connection type -> *LDAP connection*
 * LDAP type -> *Generic LDAP Configuration*
 * base context -> Your *Base DN*
