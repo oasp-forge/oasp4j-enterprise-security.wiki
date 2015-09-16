@@ -10,12 +10,16 @@
 
 If OpenIDM runs, you can access the dashboard for 
 
-=== admins: via `http(s)://host:8443/admin`
+=== admins: 
+
+via `http(s)://host:8443/admin`
 
 initial credentials: 
 `username / password: openidm-admin`
 
-=== users: via `http(s)://host:8443/openidmui/index.html`
+=== users: 
+
+via `http(s)://host:8443/openidmui/index.html`
 
 [NOTE]
 ====
