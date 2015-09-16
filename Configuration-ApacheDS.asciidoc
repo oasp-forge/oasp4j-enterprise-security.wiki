@@ -6,6 +6,7 @@
 After ApacheDS is installed use the following steps: 
 
 . Start ApacheDS using `$ApacheDirectoryStudio/ApacheDirectoryStudio.exe`
+
 [NOTE]
 ====
 $ApacheDirectoryStudio is an alias for the folder, where your ApacheDS is located.
