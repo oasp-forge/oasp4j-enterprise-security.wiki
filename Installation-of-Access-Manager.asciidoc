@@ -38,7 +38,13 @@ In this example, a FQDN for openDJ was added as well.
 
 ==== Step 2: Java Environment and Web Server (Tomcat)
 
-. Make sure that JDK 1.7+ is installed on the targeted system and the Java Environment Variable is set properly. (the commands "Java -version" and "javac -version" in CLI should return the installed Java version)
+. Make sure that JDK 1.7+ is installed on the targeted system and the Java Environment Variable is set properly. 
++
+[NOTE]
+====
+The commands `java -version` and `javac -version` in CLI return the installed java version
+====
++
 . http://tomcat.apache.org/tomcat-7.0-doc/setup.html[Install Tomcat] by extracting the downloaded Tomcat archive.
 . Startup Tomcat by executing %TomcatFolder%/bin/Startup.bat on windows (or %TomcatFolder%/bin/Startup.sh on linux). If multiple Web Servers should run parallel, The HTTP- and shutdown-port need to be adjusted to avoid collisions.
 . After Startup finished Tomcat's home page should be available under e.g. http://openam.example.com:8080 (depending on the FQDN)
