@@ -4,14 +4,14 @@ In this chapter a brief introduction to the installation part of OpenAM 12.0.0 i
 
 === Useful links
 
-* http://docs.forgerock.org/en/index.html?product=openam[OpenAM Documentation]
-* http://docs.forgerock.org/en/openam/11.0.0/install-guide/[Installation Guide (version 11.0.0)]
+* link:http://docs.forgerock.org/en/index.html?product=openam[OpenAM Documentation]
+* link:https://backstage.forgerock.com/#!/docs/openam/12.0.0/install-guide[Installation Guide (v12.0.0)]
 
 === Prerequisites
 
-* http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html[Java Development Kit 1.7+]
-* http://tomcat.apache.org/download-70.cgi[Apache Tomcat 7] or other Java based Web-Server (Tomcat is recommended)
-* https://backstage.forgerock.com/#!/downloads/OpenAM/OpenAM%20Enterprise/12.0.0/OpenAM%2012/zip#list[OpenAM 12.0.0 Enterprise] (registration is required) use of nightly-builds or sources might also be possible
+* link:http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html[Java Development Kit 1.7+]
+* link:http://tomcat.apache.org/download-70.cgi[Apache Tomcat 7] or other Java based Web-Server (Tomcat is recommended)
+* link:https://backstage.forgerock.com/#!/downloads/OpenAM/OpenAM%20Enterprise/12.0.0/OpenAM%2012/zip#list[OpenAM 12.0.0 Enterprise] (registration is required) use of nightly-builds or sources might also be possible
 
 
 [WARNING]
@@ -23,9 +23,9 @@ Running OpenAM on Tomcat 7.0.30 causes an infinite-loop. It is necessary to take
 
 ==== Step 1: Preparing a Fully-Qualified Domain Name (FQDN)
 
-The first Step that is recommended and mandatory for running OpenAM on the targeted system is to setup a http://en.wikipedia.org/wiki/Fully_qualified_domain_name[Fully-Qualified Domain Name] (FQDN). This is necessary because OpenAM uses HTTP cookies to keep track of sessions for single sign-on.
+The first Step that is recommended and mandatory for running OpenAM on the targeted system is to setup a link:http://en.wikipedia.org/wiki/Fully_qualified_domain_name[Fully-Qualified Domain Name (FQDN)]. It's necessary because OpenAM uses HTTP cookies to keep track of sessions for single sign-on.
 
-How to getting started: You can edit the host file of the target system, which will run OpenAM. The way the host file has to be edited depends on the OS that is running on the system:
+How to get started: You can edit the host file of the target system, which will run OpenAM. The way the host file has to be edited depends on the OS that is running on the system:
 
 . For Windows the host file is typically located at `%sysroot%\Windows\System32\drivers\etc\`. Edit it by opening in your preferred editor (as admin). On most Linux distributions, `/etc/hosts` is the file you have to edit.
 . Add a FQDN (e.g. `openam.sixgems.org`) at the end of the host file which points to the Loopback address (`127.0.0.1`). Afterwards the end of the host file should look something like this:
@@ -45,13 +45,13 @@ In this example, a FQDN for OpenDJ was added as well.
 The commands `java -version` and `javac -version` in CLI return the installed java version
 ====
 +
-. http://tomcat.apache.org/tomcat-7.0-doc/setup.html[Install Tomcat] by extracting the downloaded Tomcat archive.
+. link:http://tomcat.apache.org/tomcat-7.0-doc/setup.html[Install Tomcat] by extracting the downloaded Tomcat archive.
 . Startup Tomcat by executing `%TomcatFolder%\bin\Startup.bat` on Windows (or `$TomcatFolder/bin/Startup.sh` on Linux). If multiple instances should run in parallel, the ports for http, shutdown etc. have to be adjusted to avoid collisions.
 . After the startup is finished Tomcat's home page should be available under e.g. `http://openam.example.com:8080` (depending on the FQDN)
 
 ==== Step 3: OpenAM installation
 
-. Download OpenAM 12.0.0 .war Version linked in Prerequisites-Section or alternatively a https://forgerock.org/downloads/openam-builds/[Nightly-Build]
+. Download OpenAM 12.0.0 .war Version linked in Prerequisites-Section or alternatively a link:https://forgerock.org/downloads/openam-builds/[Nightly build]
 . Deploy the OpenAM .war File in Tomcat as openam.war. There are multiple ways to achieve this. One is to simply copy the .war file (renamed to openam.war) to the webapps folder of the Tomcat installation `%TomcatFolder%\webapps`. OpenAM will automatically be deployed and is afterwards available on `http://openam.example.com:8080/openam`.
 
 [NOTE]
@@ -66,7 +66,7 @@ Policy Agent [UrlAccessAgent] password to [AnyOtherPassword], and then click Cre
 Configuration to configure OpenAM.
 . When you see the *Configuration Complete!* dialog, click the *Proceed to Login*
 link, and then log in as amAdmin.
-After logging in OpenAM should redirect you to the console at `http://openam.example.com:8080/openam/task/Home` 
+After logging in OpenAM should redirect you to the console at `link:http://openam.example.com:8080/openam/task/Home[]` 
 and then to the *Common Tasks* tab.
 
 ==== (Optional) Step 4: Installation of the *Client SDK*
@@ -74,7 +74,7 @@ and then to the *Common Tasks* tab.
 The Client SDK which is also included in the OpenAM download package is a small and lightweight app which can 
 be deployed on the same Tomcat server that runs the OpenAM application. It is useful to test e.g. OpenAM login functionalities and single sign-on tokens generated by OpenAM.
 
-Follow https://backstage.forgerock.com/#!/docs/openam/12.0.0/dev-guide/chap-jdk[this guide] to install it.
+Follow link:https://backstage.forgerock.com/#!/docs/openam/12.0.0/dev-guide/chap-jdk[this guide] to install it.
 
 
 
