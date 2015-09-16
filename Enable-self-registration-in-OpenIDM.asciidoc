@@ -18,7 +18,7 @@ Now users can make a self registration for the System and can access it at `..:8
 image:http://fs2.directupload.net/images/150812/cskq48r2.jpg[Self Registration]
 
 == Set-up E-Mail notifications for password reset
-To set-up email notifications for enforcing the user to change his password after a period of time, follow the link:https://backstage.forgerock.com/#!/docs/openidm/3.0.0/integrators-guide/chap-workflow#use-case-6[link][Forgerock guide]
+To set-up email notifications for enforcing the user to change his password after a period of time, follow the link:https://backstage.forgerock.com/#!/docs/openidm/3.0.0/integrators-guide/chap-workflow#use-case-6[Forgerock guide]
 Forgerock guide make a description which files have to be edited, please edit files as described, but consider that you have to copy these files from ..\openidm\samples\usecase\usecase6 to and edit them if needed
 
 . `..\openidm\conf\external.email.json`
