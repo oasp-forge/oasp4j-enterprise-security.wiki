@@ -44,11 +44,11 @@ Handle all properties like `uid`, which can be seen in the picture.
 +
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/40.jpg[]
 
-=== Configuration of mapping per configuration file
+=== Configuration of a mapping via configuration file
 
-After a connection to your Identity Provider is created it is possible to make the configuration of mapping per config-file. The path of the config file for the mapping: _../openidm/conf/sync.json_ 
+After a connection between your identity provider and OpenIDM is established, it's possible to create the mappings via loading a pre-defined config-file. The config file is called `sync.json` and it has to go in `$openidm/conf/`.
 
-Preconfigured **sync.json**
+Pre-defined `*sync.json*`:
 
 [source,json]
 ----
@@ -330,7 +330,7 @@ Preconfigured **sync.json**
 }
 ----
 
-=== Configuration of mapping per user interface
+=== Configuration of a mapping via user interface
 
 . After the connection is created bidirectional mapping is needed. At one side a mapping from OpenIDM to ApacheDS and Vice Versa. To create a new Mapping select "New Mapping". 
 image:http://fs1.directupload.net/images/150807/9x6jjm5m.jpg[]
