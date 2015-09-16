@@ -8,10 +8,10 @@
 ====
 +
 . Afterwards start *ControlPanel*, which can be found at `$opendj/bin/ControlPanel` image:http://fs2.directupload.net/images/150310/oji2jass.png[]
-. Create a new *Base DN* by selecting *Neuer Basis-DN*. If desired, it's possible to generate dummy users for testing.
+. Create a new *Base DN* by selecting "*Neuer Basis-DN*". If desired, it's possible to generate dummy users for testing.
 image:http://fs1.directupload.net/images/150310/gmay4syu.png[]
 image:http://fs2.directupload.net/images/150310/yvta9myz.png[]
-. To create a real user select *Einträge verwalten* -> "Neuer Benutzer" on your recently created *Base DN*.
+. To create a real user select *Einträge verwalten* -> "*Neuer Benutzer*" on your recently created *Base DN*.
 image:http://fs2.directupload.net/images/150310/il98x8ov.png[]
 
 OpenDJ is now installed and configured to work. Next step is to link:https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Connecting-OpenAM-with-OpenDJ[connect OpenAM to OpenDJ].
