@@ -1,3 +1,5 @@
+{{ This is a spoiler }}
+
 === Helpful links: 
 
 * link:https://www.forgerock.com/products/identity-management/[Identity Management with OpenIDM]
