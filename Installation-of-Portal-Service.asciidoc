@@ -6,7 +6,7 @@ First, set up a new servlet container, preferably tomcat 7.0.x. Only setting up 
 
 [NOTE]
 ====
-`$CATALINA_BASE` & `$CATALINA_HOME` are tomcats environment variables. See link:https://tomcat.apache.org/tomcat-7.0-doc/introduction.html[this], for more details.
+`$CATALINA_BASE` & `$CATALINA_HOME` are tomcats environment variables. See link:https://tomcat.apache.org/tomcat-7.0-doc/introduction.html[this] for more detail.
 ====
 
 === Step 2: Install the JavaEE Policy Agent
