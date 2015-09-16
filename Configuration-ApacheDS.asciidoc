@@ -42,7 +42,7 @@ image:http://fs1.directupload.net/images/150804/zuneafez.jpg[]
 Structure of `dc=sixgems,dc=org`:
 image:http://fs1.directupload.net/images/150804/2dfr7svv.jpg[]
 +
-Structure of `ou=People,dc=sixgems,dc=org` organizational unit.
+Structure of `ou=People,dc=sixgems,dc=org` organizational unit:
 image:http://fs1.directupload.net/images/150912/xeqjatwk.jpg[]
 +
 [NOTE]
