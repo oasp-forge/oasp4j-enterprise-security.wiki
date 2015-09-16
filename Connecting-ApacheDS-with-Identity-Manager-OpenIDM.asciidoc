@@ -10,11 +10,9 @@
 
 Before connecting OpenIDM to ApacheDS, configure the ApacheDS server and a connection then start the server. Since the ApacheDS server is running and OpenIDM is installed a connection between ApacheDS and OpenIDM has to be created. OpenIDM can be configured either via the user interface or via config files. This guide contains the necessary instructions to establish a connection and to do mappings.
 
-. Create a connection to your LDAP provider with "New connector". 
+. Create a connection to your LDAP provider with *New Connector*: 
 
-Select the following:
-
-* Connector type -> *LDAP Connector - 1.4.0.0*
+* Connector Type -> *LDAP Connector - 1.4.0.0*
 * LDAP Type -> *Generic LDAP Configuration*
 * Account Distinguished Name -> *Admin credentials*
 
