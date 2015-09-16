@@ -29,7 +29,7 @@ Forgerock guide make a description which files have to be edited, please edit fi
 
 [NOTE]
 ====
-Workflow *passwordChangeReminder.bpmn20.xml* file is not mentioned in the forgerock file. It is neccessary to copy this xml as well.
+Workflow *passwordChangeReminder.bpmn20.xml* file is not mentioned in the forgerock guide. It is neccessary to copy this xml as well.
 ==== 
 
 == Change UI Design and UI Path
