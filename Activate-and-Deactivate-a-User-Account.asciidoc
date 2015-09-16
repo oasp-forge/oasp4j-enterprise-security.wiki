@@ -1,5 +1,5 @@
 === Activate and Deactivate a User Account
-For activation / deactivation of user accounts three steps should be done. LDAP Model by identity provider should be adjusted (Schema Editor of ApacheDS), OpenIDM and OpenAM Mapping should be also created. In the standard LDAP Schema of ApacheDS as identitity provider there is no defenition of _ObjectClass inetUser_, so this ObjectClass should be added to the Schema you use.
+Activation / deactivation of user accounts can be done in three steps. LDAP Model by identity provider should be adjusted (Schema Editor of ApacheDS), OpenIDM and OpenAM Mapping should be also created. In the standard LDAP Schema of ApacheDS as identity provider there is no definition of _ObjectClass inetUser_, so this ObjectClass should be added to the Schema you use.
 --
 * Documentation: link:https://lists.openshift.redhat.com/docs/manuals/dir-server/8.1/schema/inetUser.html[inetUser]
 * Documentation: link:https://directory.apache.org/studio/users-guide/schema_editor/tasks_creating_new_object_class.html[creating a new ObjectClass in ApacheDS]
@@ -12,7 +12,7 @@ image:http://fs2.directupload.net/images/150831/estp3w6e.jpg[Add ObjectClasses t
 . The next step is to create a mapping for the new attribute inetUserStatus. At frist add inetUserStatus to the existing connection in OpenIDM like in link:Connecting-ApacheDS-with-Identity-Manager-OpenIDM#creation-of-connection-to-apacheds[Step 2]. Then adjust your existing mappings with the new attribute and save your changes. 
 image:http://fs2.directupload.net/images/150831/mx4bcbb9.jpg[Mapping with new Attribute]
 image:http://fs1.directupload.net/images/150831/tnbqx6xx.jpg[Mapping with new Attribute]
-Now it is possible to activate and deactivate user with the OpenIDM User Management User Interface:
+Now, it is possible to activate and deactivate user with the OpenIDM User Management User Interface:
 image:http://fs1.directupload.net/images/150831/k4kt7ppt.jpg[Activate / Deactivate User Interface]
 
 . The last step is to create or to assure the mapping in OpenAM. For that go to the path Zugriffsteuerung -> Select realm -> Data Stores -> ApacheDS. Scroll down and assure this mapping for the Attribute.
