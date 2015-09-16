@@ -10,18 +10,19 @@ After ApacheDS is installed use the following steps:
 image:http://fs2.directupload.net/images/150804/vmyv858p.jpg[]
 image:http://fs2.directupload.net/images/150804/jtzhos8l.jpg[]
 +
-. After the server is created, doubleclick your new Server to see and adjust the config file
+. After the server is created, doubleclick your new server to see and adjust the config file
 image:http://fs1.directupload.net/images/150804/ybbxbeos.jpg[]
 +
 . The *Partition* tab is for creating or editing partitions. See this for link:https://directory.apache.org/apacheds/basic-ug/1.4.3-adding-partition.html[more info] on the topic. 
 image:http://fs1.directupload.net/images/150804/aaqp37hx.jpg[]
 +
-. After saving your configuration (of the server) -> start the server. 
+. After saving your configuration (of the server) -> Start the server. 
 image:http://fs2.directupload.net/images/150804/33rpbnrt.jpg[]
 +
 . Create a new connection:
-
++
  Default *DN* of the server: `uid=admin,ou=system`, password: `secret`
++
 image:http://fs1.directupload.net/images/150804/nqwoxziv.jpg[]
 image:http://fs1.directupload.net/images/150804/bch8mgsv.jpg[]
 image:http://fs1.directupload.net/images/150804/zuneafez.jpg[]
