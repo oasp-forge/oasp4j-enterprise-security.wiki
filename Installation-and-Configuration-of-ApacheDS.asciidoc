@@ -1,0 +1,9 @@
+== Apache Directory Studio™
+_"The Eclipse-based LDAP browser and directory client"_
+
+Requirements: JRE7 or later
+
+=== Installation
+
+. link:https://directory.apache.org/studio/[Download] Apache Directory Studio
+. Extract the folder into the desired location
