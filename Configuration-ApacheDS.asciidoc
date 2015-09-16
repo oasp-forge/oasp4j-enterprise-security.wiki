@@ -6,10 +6,10 @@
 After ApacheDS is installed use the following steps: 
 
 . Start ApacheDS using `$ApacheDirectoryStudio/ApacheDirectoryStudio.exe`
-
++
 [NOTE]
 ====
-$ApacheDirectoryStudio is an alias for the folder, where your ApacheDS is located.
+`$ApacheDirectoryStudio` is an alias for the folder, where your ApacheDS is located.
 ====
 . Create a new ApacheDS server
 image:http://fs2.directupload.net/images/150804/vmyv858p.jpg[]
