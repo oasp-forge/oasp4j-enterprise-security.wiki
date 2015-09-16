@@ -1,0 +1,50 @@
+=== Helpful Links: 
+* link:https://directory.apache.org/studio/users-guide.html[ApacheDS Users Guide]
+* link:http://www.zytrax.com/books/ldap/[LDAP for Rocket Scientists]
+* link:http://www.zytrax.com/books/ldap/ape/[LDAP Attributes and ObjectClasses]
+
+After ApacheDS is installed use the following steps: 
+
+. Start ApacheDS using `$ApacheDirectoryStudio/ApacheDirectoryStudio.exe`
+. Create a new ApacheDS server
+image:http://fs2.directupload.net/images/150804/vmyv858p.jpg[]
+image:http://fs2.directupload.net/images/150804/jtzhos8l.jpg[]
++
+. After the server is created, doubleclick your new Server to see and adjust the config file
+image:http://fs1.directupload.net/images/150804/ybbxbeos.jpg[]
++
+. The *Partition* tab is for creating or editing partitions. See this for link:https://directory.apache.org/apacheds/basic-ug/1.4.3-adding-partition.html[more info] on the topic. 
+image:http://fs1.directupload.net/images/150804/aaqp37hx.jpg[]
++
+. After saving your configuration (of the server) -> start the server. 
+image:http://fs2.directupload.net/images/150804/33rpbnrt.jpg[]
++
+. Create a new connection:
+
+ Default *DN* of the server: `uid=admin,ou=system`, password: `secret`
+image:http://fs1.directupload.net/images/150804/nqwoxziv.jpg[]
+image:http://fs1.directupload.net/images/150804/bch8mgsv.jpg[]
+image:http://fs1.directupload.net/images/150804/zuneafez.jpg[]
++
+. To adjust the LDAP structure select your DN and update attributes, etc.
++
+* Right-click `dc=sixgems,dc=org` -> *New* -> *New Context Entry*
+* *Use existing entry as template* `dc=sixgems,dc=org`
+* Click `domain` -> *Remove*, then select `organizationalUnit` -> *Add*
+* Add `ou=[your organizational unit's name]`, before the `dc=sixgems,dc=org` -> *Next* -> *Finish*
++
+Structure of `dc=sixgems,dc=org`:
+image:http://fs1.directupload.net/images/150804/2dfr7svv.jpg[]
++
+Structure of `ou=People,dc=sixgems,dc=org` organizational unit.
+image:http://fs1.directupload.net/images/150912/xeqjatwk.jpg[]
++
+[NOTE]
+====
+Do not forget to delete `domain` `objectClass`, otherwise you will get an error.
+====
++
+Structure of your user: 
+image:http://fs1.directupload.net/images/150804/8bqup6xp.jpg[]
++
+. For uploading an .ldif file the structure of your configured DN has to be the same as the structure of the .ldif file. link:https://directory.apache.org/apacheds/basic-ug/2.1.1-adding-entries.html[More Infos].
