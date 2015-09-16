@@ -70,7 +70,7 @@ For each application a new child-node with the application name should be added 
 
 ==== Step 5.2: Set up additional Attributes in JSON Web Token (JWT)
 
-Another customizable property is the `additionalAttributes`-Property which allows adding several user attributes to the generated JSON Web Token. The list of attributes should be comma seperated values and can contain the following attributes issued by OpenAM:
+Another customizable property is the `additionalAttributes` property which allows adding several user attributes to the generated JSON Web Token. The list of attributes should be comma seperated values and can contain the following attributes issued by OpenAM:
 
 * `uid` (unique identifier of the user)
 * `mail`
