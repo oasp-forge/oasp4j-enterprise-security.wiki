@@ -1,4 +1,7 @@
-{{ This is a spoiler }}
+{.spoiler}
+[[[
+ Le spoiler.
+]]]
 
 === Helpful links: 
 
