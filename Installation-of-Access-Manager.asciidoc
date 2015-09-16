@@ -38,7 +38,7 @@ In this example, a FQDN for OpenDJ was added as well.
 
 ==== Step 2: Java Environment and Web Server (Tomcat)
 
-. Make sure that JDK 1.7+ is installed on the targeted system and the Java environment variable (`$JAVA_HOME \ %JAVA_HOME%`) is set properly. 
+. Make sure that JDK 1.7+ is installed on the targeted system and the Java environment variable (`%JAVA_HOME%` (Windows), `$JAVA_HOME` (Linux)) is set properly. 
 +
 [NOTE]
 ====
@@ -52,22 +52,22 @@ The commands `java -version` and `javac -version` in CLI return the installed ja
 ==== Step 3: OpenAM installation
 
 . Download OpenAM 12.0.0 .war Version linked in Prerequisites-Section or alternatively a https://forgerock.org/downloads/openam-builds/[Nightly-Build]
-. Deploy the OpenAM .war File in Tomcat as openam.war. There are multiple ways to achieve this. One is to simply copy the war file (renamed to openam.war) in the webapps folder of the Tomcat installation `%TomcatFolder%/webapps`. OpenAM will automatically be deployed and is afterwards available on `http://openam.example.com:8080/openam`.
+. Deploy the OpenAM .war File in Tomcat as openam.war. There are multiple ways to achieve this. One is to simply copy the .war file (renamed to openam.war) to the webapps folder of the Tomcat installation `%TomcatFolder%\webapps`. OpenAM will automatically be deployed and is afterwards available on `http://openam.example.com:8080/openam`.
 
 [NOTE]
 ====
 Renaming the war file to `openam.war` will result in a nice URI, e.g. `http://host:port/openam`.
 ====
-. On the OpenAM home page, click Create Default Configuration.
-. Review the software license agreement. If you agree to the license, click "I
-accept the license agreement", and then click Continue.
+. On the OpenAM home page, click *Create Default Configuration*.
+. Review the software license agreement. If you agree to the license, click *I
+accept the license agreement* -> *Continue*.
 . Set the Default User [amAdmin] password to [AnyPassword] and the Default
 Policy Agent [UrlAccessAgent] password to [AnyOtherPassword], and then click Create
 Configuration to configure OpenAM.
-. When you see the Configuration Complete! dialog, click the Proceed to Login
+. When you see the *Configuration Complete!* dialog, click the *Proceed to Login*
 link, and then log in as amAdmin.
-After login, OpenAM should direct you to the console at http://openam.example.com:8080/openam/task/Home 
-and then to the Common Tasks tab.
+After logging in OpenAM should redirect you to the console at `http://openam.example.com:8080/openam/task/Home` 
+and then to the *Common Tasks* tab.
 
 ==== (Optional) Step 4: Installation of ClientSDK
 
