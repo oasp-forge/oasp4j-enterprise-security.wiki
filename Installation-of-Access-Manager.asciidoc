@@ -1,8 +1,8 @@
 == OpenAM 12.0.0 (Guide in progress)
 
-In this chapter a brief introduction and experiences with the installation part of OpenAM 12.0.0 will be documented. At the moment this will just cover the installation of OpenAM, but will later be extended by guides for the Web Policy Agent etc.
+In this chapter a brief introduction to the installation part of OpenAM 12.0.0 is given. At the moment this will just cover the installation of OpenAM, but will later be extended by guides for the Web Policy Agent etc.
 
-=== Usefull Links
+=== Useful links
 
 * http://docs.forgerock.org/en/index.html?product=openam[OpenAM Documentation]
 * http://docs.forgerock.org/en/openam/11.0.0/install-guide/[Installation Guide (version 11.0.0)]
@@ -21,14 +21,14 @@ Running OpenAM on Tomcat 7.0.30 causes an infinite-loop. It is necessary to take
 
 === Installation
 
-==== Step 1: Preparing a Fully-Qualified Domain Name
+==== Step 1: Preparing a Fully-Qualified Domain Name (FQDN)
 
-The first Step that is recommended and mandatory for running OpenAM on the targeted system is to setup a http://en.wikipedia.org/wiki/Fully_qualified_domain_name[Fully-Qualified Domain Name] (FQDN). This is neccessary because OpenAM uses HTTP Cookies to keep track of sessions for single sign on, and setting and reading cookies depends on the Server Name and Domain.
+The first Step that is recommended and mandatory for running OpenAM on the targeted system is to setup a http://en.wikipedia.org/wiki/Fully_qualified_domain_name[Fully-Qualified Domain Name] (FQDN). This is necessary because OpenAM uses HTTP cookies to keep track of sessions for single sign-on.
 
-How to: For getting started you can edit the host-file of the targeted system that should run OpenAM. The way the host-file is edited depends on the OS that runs on the system:
+How to getting started: You can edit the host file of the target system, which will run OpenAM. The way the host file has to be edited depends on the OS that is running on the system:
 
-. For Windows the host-file is typically located at `%sysroot%\Windows\System32\drivers\etc\` . Edit it by opening in preferred Editor (as admin). On most Linux distributions, `/etc/hosts` is the file you want to edit.
-. add a FQDN (for example `openam.sixgems.org`) at the end of the host file which points to the Loopback address (`127.0.0.1`). Afterwards the end of the host file should look something like this:
+. For Windows the host file is typically located at `%sysroot%\Windows\System32\drivers\etc\`. Edit it by opening in your preferred editor (as admin). On most Linux distributions, `/etc/hosts` is the file you have to edit.
+. Add a FQDN (e.g. `openam.sixgems.org`) at the end of the host file which points to the Loopback address (`127.0.0.1`). Afterwards the end of the host file should look something like this:
 
 ----
 127.0.0.1	openam.sixgems.org opendj.sixgems.org
