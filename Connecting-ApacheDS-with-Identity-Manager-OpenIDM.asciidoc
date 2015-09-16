@@ -24,8 +24,13 @@ Connector names should only contain alphanumeric characters.
 image:http://fs2.directupload.net/images/150807/uyr5g8nz.jpg[]
 image:http://fs1.directupload.net/images/150807/a87q5eb4.jpg[]
 
-. After all required data is entered, validate connection with corresponding button on the page below. 
-*Do not delete pre selected __NAME__ (DN of each Person) and __PASSWORD__ attributes.*
+. After all required information is entered, validate the connector with the *Validate* button down on the page. 
+
+[WARNING]
+====
+*Don't delete pre-selected __NAME__ (DN of each Person) and __PASSWORD__ attributes.*
+====
+
 Then select "Add ObjectType" for selecting LDAP Attributes with "Add Property". After all required attributes are added, save your changes with "Save ObjectType and Close" on the page below. Click "Add" to create the configured connection.
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/40.jpg[]
 
