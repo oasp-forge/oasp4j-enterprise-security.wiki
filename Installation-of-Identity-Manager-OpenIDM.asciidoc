@@ -3,7 +3,6 @@
 * link:http://openidm.forgerock.org/doc/bootstrap/install-guide/[OpenIDM Installation Guide]
 * link:http://openidm.forgerock.org/doc/bootstrap/integrators-guide/[OpenIDM Integrator Guide]
 
-
 . For the installation of OpenIDM (v3.1.0) download the link:https://backstage.forgerock.com/#!/downloads/OpenIDM/OpenIDM%20Enterprise/3.1.0/OpenIDM%203.1.0/zip#list[.zip File].
 . Extract the folder into the desired location.
 . Run the `%openidm%/startup.bat` file to start OpenIDM.
