@@ -1,0 +1,18 @@
+=== Helpful links: 
+* link:https://www.forgerock.com/products/identity-management/[Identity Management with OpenIDM]
+* link:https://backstage.forgerock.com/#!/downloads[Download OpenIDM] (used Version 3.1.0)
+* link:http://openidm.forgerock.org/doc/bootstrap/install-guide/[OpenIDM Installation Guide]
+* link:http://openidm.forgerock.org/doc/bootstrap/integrators-guide/[OpenIDM Integrator Guide]
+
+. For the installation of OpenIDM download the link:https://backstage.forgerock.com/#!/downloads/OpenIDM/OpenIDM%20Enterprise/3.1.0/OpenIDM%203.1.0/zip#list[.zip File].
+. Extract the folder into the desired location.
+. Run the `%openidm%/startup.bat` file to start OpenIDM.
+
+If OpenIDM runs, you can access the Dashboard for 
+### admins: ...:8443/admin 
+(By default, OpenIDM listens for HTTP and HTTPS connections on ports 8080 and 8443, respectively. To change the default port, edit the ../openidm/conf/boot/boot.properties)
+  initial credentials: 
+* username: openidm-admin 
+* pw: openidm-admin
+
+### users: ...:8443/openidmui/index.html
