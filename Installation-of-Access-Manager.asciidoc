@@ -27,8 +27,8 @@ The first Step that is recommended and mandatory for running OpenAM on the targe
 
 How to: For getting started you can edit the host-file of the targeted system that should run OpenAM. The way the host-file is edited depends on the OS that runs on the system:
 
-. For Windows the host-file is typically located at %sysroot%\Windows\System32\drivers\etc\ . Edit it by opening in preferred Editor (as admin). On most Linux distributions, /etc/hosts is the file you want to edit.
-. add a FQDN (for example "openam.sixgems.org") at the end of the host file which points to the Loopback address (127.0.0.1). Afterwards the end of the host-file should look equal to this:
+. For Windows the host-file is typically located at `%sysroot%\Windows\System32\drivers\etc\` . Edit it by opening in preferred Editor (as admin). On most Linux distributions, `/etc/hosts` is the file you want to edit.
+. add a FQDN (for example `openam.sixgems.org`) at the end of the host file which points to the Loopback address (`127.0.0.1`). Afterwards the end of the host file should look something like this:
 
 ----
 127.0.0.1	openam.sixgems.org opendj.sixgems.org
