@@ -19,4 +19,4 @@
 ** link:Enable-self-registration-in-OpenIDM[Enable self-registration in OpenIDM]
 *** link:Enable-self-registration-in-OpenIDM#Self-Registration[Self Registration]
 *** link:Enable-self-registration-in-OpenIDM#E-Mail-notifications-for-password-reset[E-Mail notifications for password reset]
-*** Change UI Design and UI Path
+*** link:Enable-self-registration-in-OpenIDM#Change-UI-Design-and-UI-Path[Change-UI-Design-and-UI-Path]
