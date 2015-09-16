@@ -24,7 +24,11 @@ Forgerock guide make a description which files have to be edited, please edit fi
 * ..\openidm\conf\schedule-taskscan_passwordchange.json
 * ..\openidm\script\onStoreManagedUser.js
 * ..\openidm\script\passwordchange.js
-* ..\openidm\workflows\passwordChangeReminder.bpmn20.xml (!not mentioned in the forgerock guide)
+* ..\openidm\workflows\passwordChangeReminder.bpmn20.xml
+[NOTE]
+====
+Workflow *passwordChangeReminder.bpmn20.xml* file is not mentioned in the forgerock file. It is neccessary to copy this xml as well.
+==== 
 
 == Change UI Design and UI Path
 * The UI Path for users can be changed under _../openidm/conf/ui.context-enduser.json_. Change the setting as followed `"urlContextRoot" : "/desiredurl"`. More Infos: link:http://openidm.forgerock.org/doc/bootstrap/integrators-guide/#ui-path[Integrators Guide: UI Path].
