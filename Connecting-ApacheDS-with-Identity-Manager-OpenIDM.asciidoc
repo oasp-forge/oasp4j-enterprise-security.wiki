@@ -10,12 +10,12 @@
 
 Before connecting OpenIDM to ApacheDS, configure ApacheDS server and a connection, start the server. Since the ApacheDS server is running and OpenIDM is installed a connection between ApacheDS and OpenIDM has to be created. It is possible to configure OpenIDM per config files, but also with the user interface. In this guide you can find the instruction how to create a connection per user interface and how to configure mappings both per user interface and configuration files.
 
-. Create a connection to your LDAP provider with "New connector". Select as Connection Type "Ldap connection", as Ldap Type "Generic Ldap Configuration" and your Base DN in Base context field. Connection name can be only numeric.
+. Create a connection to your LDAP provider with "New connector". Select Connection Type as "Ldap connection", Ldap Type as "Generic Ldap Configuration" and your Base DN in Base context field. Connection name can only be  numeric.
 image:http://fs2.directupload.net/images/150807/uyr5g8nz.jpg[]
 image:http://fs1.directupload.net/images/150807/a87q5eb4.jpg[]
 
-. After all required data is entered, validate connection with correspondning button on the page bellow. 
-*Do not delete preselected __NAME__ (DN of each Person) and __PASSWORD__ attributes.*
+. After all required data is entered, validate connection with corresponding button on the page below. 
+*Do not delete pre selected __NAME__ (DN of each Person) and __PASSWORD__ attributes.*
 Then select "Add ObjectType" for selecting LDAP Attributes with "Add Property". After all required attributes are added, save your changes with "Save ObjectType and Close" on the page below. Click "Add" to create the configured connection.
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/40.jpg[]
 
@@ -307,7 +307,7 @@ Preconfigured **sync.json**
 
 === Configuration of mapping per user interface
 
-. After the connection is created bidirectional mapping is needed. At one side a mapping from OpenIDM to ApacheDS and the other way around. To create a new Mapping select "New Mapping". 
+. After the connection is created bidirectional mapping is needed. At one side a mapping from OpenIDM to ApacheDS and Vice Versa. To create a new Mapping select "New Mapping". 
 image:http://fs1.directupload.net/images/150807/9x6jjm5m.jpg[]
 
 . At first, select ApacheDS as a source - select ApacheDS with "Add to Mapping". As target select the OpenIDM internal user directory "user". *Select "linked mapping" as well*. Then select "Create mapping" to accomplish the mapping.
@@ -332,7 +332,7 @@ image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Gu
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/38.JPG[]
 image:http://fs2.directupload.net/images/150807/66m3xs8u.jpg[]
 
-. When the mapping is done, synchronization have to be activated, so any changes on the data through OpenIDM is saved to ApacheDS. To achieve it select the "Reconciliation" tab and select "Default Actions" for "Current Policy", save changes. 
+. When the mapping is done, synchronization has to be activated, so any changes on the data through OpenIDM is saved to ApacheDS. To achieve it select the "Reconciliation" tab and select "Default Actions" for "Current Policy", save changes. 
 image:http://fs1.directupload.net/images/150820/w8xfga9s.jpg[]
 
 . It is possible to make an automatic reconciliation, so OpenIDM storage is automatically synchronized to ApacheDS. For both mappings, select the tab "Scheduling", "Add reconciliation schedule" and select desired interval.
