@@ -90,7 +90,7 @@ policyFunctions.externalUserPrefix = function(fullObject, value, params, propert
 ...
 ----
 ====
-. Edit a part of the *policy.json* config file in `..\openidm\conf\policy.json` as follows:
+Edit a part of the *policy.json* config file in `..\openidm\conf\policy.json` as follows:
 [source,js]
 ----
 /*edit the policy part of userName: add external-user-prefix part and change the min length of the userName*/
@@ -132,8 +132,8 @@ policyFunctions.externalUserPrefix = function(fullObject, value, params, propert
                     ]
                 },
 ----
-+
-. Add translations for the "EXTERNAL_USER_PREFIX" constant in following files 
+
+ Add translations for the "EXTERNAL_USER_PREFIX" constant in following files 
 * `..\openidm\ui\default\admin\public\locales\en\translation.json`
 * `..\openidm\ui\default\enduser\public\locales\en\translation.json`
 [source,js]
