@@ -75,12 +75,12 @@ Instead of downloading the file you can copy a *policy.js* file from `\openidm\b
 ----
 /*add a new policy function*/
 ...
-policyFunctions.externalUserPrefix = function(fullObject, value, params, property) 
-{
+policyFunctions.externalUserPrefix = function(fullObject, value, params, property) {
 		var copyValue = value;
 		var prefix = params.prefix;
+		var prefixLength = prefix.length;
 		
-        if (copyValue.substring(0,prefix.length)!=prefix) {
+        if (copyValue.substring(0, prefixLength)!=prefix) {
             return [ { "policyRequirement" : "EXTERNAL_USER_PREFIX"}];
         }
 
@@ -103,7 +103,7 @@ policyFunctions.externalUserPrefix = function(fullObject, value, params, propert
                             "policyId" : "not-empty"
                         },
                         {
-                            "policyId" : "external-user-prefix"
+                            "policyId" : "external-user-prefix",
                             "params" : {
                                 "prefix" : "ext_"
                             }
