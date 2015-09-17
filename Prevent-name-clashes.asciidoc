@@ -3,9 +3,9 @@ If you enable self registration for link:Enable-self-registration-in-OpenIDM[ext
 ## Template changes of *.html file in OpenIDM
 To make changes in OpenIDM html files it is necessary to create new html files in corresponding extension folder.
 Copy following file:
-_..\openidm\ui\*default*\enduser\public\templates\user\UserRegistrationTemplate.html_
+`..\openidm\ui\*default*\enduser\public\templates\user\UserRegistrationTemplate.html`
 Paste it in:
-_..\openidm\ui\*extension*\templates\user_
+`..\openidm\ui\*extension*\templates\user`
 Now you can adjust the template without loosing the previous version (line 16):
 
 [source,HTML]
