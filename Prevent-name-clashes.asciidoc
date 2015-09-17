@@ -92,7 +92,7 @@ policyFunctions.externalUserPrefix = function(fullObject, value, params, propert
 . Edit a part of the *policy.json* config file in `..\openidm\conf\policy.json` as follows:
 [source,js]
 ----
-/*edit the policy part of userName*/
+/*edit the policy part of userName: add external-user-prefix part and change the min length of the userName*/
 ...
 {
                     "name" : "userName",
@@ -103,12 +103,12 @@ policyFunctions.externalUserPrefix = function(fullObject, value, params, propert
                         {
                             "policyId" : "not-empty"
                         },
-                        *{
+                        {
                             "policyId" : "external-user-prefix"
                             "params" : {
                                 "prefix" : "ext_"
                             }
-                        },*
+                        },
                         {
                             "policyId" : "unique"
                         },
@@ -126,7 +126,7 @@ policyFunctions.externalUserPrefix = function(fullObject, value, params, propert
                         {
                             "policyId" : "minimum-length",
                             "params" : {
-                                *"minLength" : 8*
+                                "minLength" : 8
                             }
                         }
                     ]
