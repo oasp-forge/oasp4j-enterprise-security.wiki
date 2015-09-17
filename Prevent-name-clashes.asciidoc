@@ -53,3 +53,37 @@ if (object.userName.substring(0,4) != 'ext_') {
 	object.userName = 'ext_' + object.userName;
 } 
 ----
+
+== Add validation rule in OpenIDM
+After changes in templates and adding new scripts for mapping of internal user store and an further identity provider, we need a validation rule in OpenIDM, so only userName with prefix *ext_* is valid. Four files have to be adjusted: 'policy.js', 'policy.json' and two 'translation.json' files. 
+. Download the policy.js file and paste it to '..\openidm\script\'
+[ALTERNATIVE]
+====
+Instead of downloading the file you can copy a *policy.js* file from '\openidm\bin\defaults\script\' and paste it to the path mentioned above. Edit it as follows:
+. add a policy "interface"
+----
+...
+{   
+            "policyId" : "external-user-prefix",
+            "policyExec" : "externalUserPrefix",  
+            "policyRequirements" : ["EXTERNAL_USER_PREFIX"]
+},
+...
+----
+. add a new policy function
+----
+...
+policyFunctions.externalUserPrefix = function(fullObject, value, params, property) 
+{
+		var copyValue = value;
+		var prefix = params.prefix;
+		
+        if (copyValue.substring(0,prefix.length)!=prefex) {
+            return [ { "policyRequirement" : "EXTERNAL_USER_PREFIX"}];
+        }
+
+        return [];
+    };
+...
+----
+====
