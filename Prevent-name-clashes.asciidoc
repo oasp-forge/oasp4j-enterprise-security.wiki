@@ -147,5 +147,5 @@ Edit a part of the *policy.json* config file in `..\openidm\conf\policy.json` as
 ...
 "EXTERNAL_USER_PREFIX" : "Prefix ext_ is missing",
 ----
-After all steps the user knows that he has to add a prefix for his userName, otherwise the system does not allow to make the registration. The same rule is valid as well as for endusers, but also for an admin who wants to create a new useraccount.
+After all steps the user knows that he has to add a prefix for his userName, otherwise the system does not allow to make the registration. The same rule is valid as well as for endusers, but also for an admin who wants to create a new useraccount. A placeholder *ext_userName* is set to indicate user how his userName should look like.
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/41.JPG[]
