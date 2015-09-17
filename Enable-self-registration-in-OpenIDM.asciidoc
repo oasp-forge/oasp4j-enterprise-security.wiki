@@ -14,6 +14,8 @@ To enable self-registration for users open `../openidm/conf/ui-configuration.jso
 Set "selfRegistration" and "securityQuestions" to true.
 You can change pre-selected security questions at `../openidm/conf/ui-secquestions.json`.
 
+By default, "securityAnswers" need to consist of at least 16 characters. This can be changed in `../openidm/conf/policy.json` where name is "securityAnswer" containing the policy with policyId "minimum-length".
+
 Now users can make a self registration for the System and can access it at `..:8443/openidmui/index.html#login/`,  and change their password with a security question, if it is forgotten.
 image:http://fs2.directupload.net/images/150812/cskq48r2.jpg[Self Registration]
 
