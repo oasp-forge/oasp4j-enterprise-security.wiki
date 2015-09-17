@@ -80,7 +80,7 @@ policyFunctions.externalUserPrefix = function(fullObject, value, params, propert
 		var copyValue = value;
 		var prefix = params.prefix;
 		
-        if (copyValue.substring(0,prefix.length)!=prefex) {
+        if (copyValue.substring(0,prefix.length)!=prefix) {
             return [ { "policyRequirement" : "EXTERNAL_USER_PREFIX"}];
         }
 
