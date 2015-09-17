@@ -55,11 +55,11 @@ if (object.userName.substring(0,4) != 'ext_') {
 ----
 
 == Add validation rule in OpenIDM
-After changes in templates and adding new scripts for mapping of internal user store and an further identity provider, we need a validation rule in OpenIDM, so only userName with prefix *ext_* is valid. Four files have to be adjusted: 'policy.js', 'policy.json' and two 'translation.json' files. 
-. Download the policy.js file and paste it to '..\openidm\script\'
+After changes in templates and adding new scripts for mapping of internal user store and an further identity provider, we need a validation rule in OpenIDM, so only userName with prefix *ext_* is valid. Four files have to be adjusted: `policy.js`, `policy.json` and two `translation.json` files. 
+. Download the policy.js file and paste it to `..\openidm\script\`
 [ALTERNATIVE]
 ====
-Instead of downloading the file you can copy a *policy.js* file from '\openidm\bin\defaults\script\' and paste it to the path mentioned above. Edit it as follows:
+Instead of downloading the file you can copy a *policy.js* file from `\openidm\bin\defaults\script\` and paste it to the path mentioned above. Edit the file as follows:
 [source,js]
 ----
 /*add a policy "interface"*/
@@ -89,3 +89,47 @@ policyFunctions.externalUserPrefix = function(fullObject, value, params, propert
 ...
 ----
 ====
+. Edit a part of the *policy.json* config file in `..\openidm\conf\policy.json` as follows:
+[source,js]
+----
+/*edit the policy part of userName*/
+...
+{
+                    "name" : "userName",
+                    "policies" : [
+                        {
+                            "policyId" : "required"
+                        },
+                        {
+                            "policyId" : "not-empty"
+                        },
+                        *{
+                            "policyId" : "external-user-prefix"
+                            "params" : {
+                                "prefix" : "ext_"
+                            }
+                        },*
+                        {
+                            "policyId" : "unique"
+                        },
+                        {
+                            "policyId" : "no-internal-user-conflict"
+                        },
+                        {
+                            "policyId" : "cannot-contain-characters",
+                            "params" : {
+                                "forbiddenChars" : [
+                                    "/"
+                                ]
+                            }
+                        },
+                        {
+                            "policyId" : "minimum-length",
+                            "params" : {
+                                *"minLength" : 8*
+                            }
+                        }
+                    ]
+                },
+...
+----
