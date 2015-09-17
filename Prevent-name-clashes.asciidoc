@@ -143,5 +143,5 @@ policyFunctions.externalUserPrefix = function(fullObject, value, params, propert
 ...
 "validation" : {
 ...
-"EXTERNAL_USER_PREFEX" : "Prefix ext_ is missing",
+"EXTERNAL_USER_PREFIX" : "Prefix ext_ is missing",
 ----
