@@ -67,6 +67,7 @@ Instead of downloading the file you can copy a *policy.js* file from `\openidm\b
 {   
             "policyId" : "external-user-prefix",
             "policyExec" : "externalUserPrefix",  
+            "clientValidation": true,
             "policyRequirements" : ["EXTERNAL_USER_PREFIX"]
 },
 ...
