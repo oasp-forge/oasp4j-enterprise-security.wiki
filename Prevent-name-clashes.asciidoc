@@ -61,6 +61,7 @@ Download the link:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/
 ====
 Instead of downloading the file you can copy a *policy.js* file from `\openidm\bin\defaults\script\` and paste it to the path mentioned above. Edit the file as follows:
 [source,js]
+====
 ----
 /*add a policy "interface"*/
 ...
@@ -89,7 +90,6 @@ policyFunctions.externalUserPrefix = function(fullObject, value, params, propert
     };
 ...
 ----
-====
 Edit a part of the *policy.json* config file in `..\openidm\conf\policy.json` as follows:
 [source,js]
 ----
