@@ -60,8 +60,9 @@ After changes in templates and adding new scripts for mapping of internal user s
 [ALTERNATIVE]
 ====
 Instead of downloading the file you can copy a *policy.js* file from '\openidm\bin\defaults\script\' and paste it to the path mentioned above. Edit it as follows:
-. add a policy "interface"
+[source,js]
 ----
+/*add a policy "interface"*/
 ...
 {   
             "policyId" : "external-user-prefix",
@@ -70,8 +71,9 @@ Instead of downloading the file you can copy a *policy.js* file from '\openidm\b
 },
 ...
 ----
-. add a new policy function
+[source,js]
 ----
+/*add a new policy function*/
 ...
 policyFunctions.externalUserPrefix = function(fullObject, value, params, property) 
 {
