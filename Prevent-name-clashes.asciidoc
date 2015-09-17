@@ -93,7 +93,6 @@ policyFunctions.externalUserPrefix = function(fullObject, value, params, propert
 [source,js]
 ----
 /*edit the policy part of userName: add external-user-prefix part and change the min length of the userName*/
-...
 {
                     "name" : "userName",
                     "policies" : [
@@ -131,5 +130,18 @@ policyFunctions.externalUserPrefix = function(fullObject, value, params, propert
                         }
                     ]
                 },
+----
+. Add translations for the "EXTERNAL_USER_PREFIX" constant in following files 
+* `..\openidm\ui\default\admin\public\locales\en\translation.json`
+* `..\openidm\ui\default\enduser\public\locales\en\translation.json`
+[source,js]
+----
 ...
+"common" : {
+...
+"form" : {
+...
+"validation" : {
+...
+"EXTERNAL_USER_PREFEX" : "Prefix ext_ is missing",
 ----
