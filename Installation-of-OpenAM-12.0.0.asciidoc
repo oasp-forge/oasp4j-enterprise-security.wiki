@@ -4,6 +4,7 @@ In this chapter a brief introduction to the installation part of OpenAM 12.0.0 i
 
 * link:http://docs.forgerock.org/en/index.html?product=openam[OpenAM Documentation]
 * link:https://backstage.forgerock.com/#!/docs/openam/12.0.0/install-guide[Installation Guide (v12.0.0)]
+* link:https://backstage.forgerock.com/#!/docs/openam/12.0.0/install-guide/chap-custom-ui[UI cusomization]
 
 === Prerequisites
 
