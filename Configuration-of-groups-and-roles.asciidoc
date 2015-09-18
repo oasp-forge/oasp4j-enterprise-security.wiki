@@ -1,5 +1,5 @@
 == Configuration of groups and roles
-To manage groups (applications or permission groups) and roles there are two alternatives. However, only one alternative which uses prefixes works fine so far. In the case of second alternative with nested groups, we encountered a problem in the access manager(OpenAM). OpenAM recognizes only the children of the hierarchy due to which it is not possible to know to which application a role belongs to. Further, it is not possible to assign user to applications within access manager (probably the same reason). Within OpenIDM, it is not possible to assign user to roles right now.
+To manage groups (applications or permission groups) and roles there are two alternatives. However, only one alternative which uses prefixes works fine so far. In the case of second alternative with nested groups, we encountered a problem in the access manager(OpenAM). OpenAM recognizes only the children of the hierarchy due to which it is not possible to know to which application a role belongs to. Further, it is not possible to assign user to applications within access manager (probably due to same reason). Within OpenIDM, it is not possible to assign user to roles right now.
 
 == Working solution with application name as prefix
 . To enable a user to access applications, it is necessary to link roles to users. For that groups and roles have to be modeled in ApacheDS. A group for general roles, which are valid for all applications and a group per each application have to be created like in pictures below. Each role have to be linked to at least one user.
@@ -11,12 +11,12 @@ Since each role have to be linked to at least one user, it is a good idea to hav
 +
 [NOTE]
 ====
-The prefix (application name) should have the same spelling like the name of the application in the portal: link:https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Installation-of-Portal-Service#step-51-set-up-routes[more info]
+The prefix (application name) should have the same spelling like the name of the application in the portal. link:https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Installation-of-Portal-Service#step-51-set-up-routes[More Info]
 ====
 +
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/43.JPG[]
 . To see roles and groups in OpenIDM ,follow the steps below (Note: in the current version of OpenIDM it is possible to see groups and roles, but you can not assign roles to user): 
-.. At first *managed groups* have to be created in OpenIDM. To create *managed groups* navigate in the admin view in OpenIDM to Resources and click "New managed object" and create a new managed object.
+.. At first *managed groups* have to be created in OpenIDM. To create *managed groups* navigate to Resources and click "New managed object" in the admin view in OpenIDM and create a new managed object.
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/25a.JPG[]
 .. Then update __GROUP__ object type in the connection like in the picture below. Navigate Resources -> Your connection -> Validate connector -> Edit ObjectType
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/20.JPG[]
