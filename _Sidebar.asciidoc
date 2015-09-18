@@ -1,6 +1,7 @@
 * link:Evaluation-and-comparison-of-OpenAM-and-Josso[Evaluation and comparison of OpenAM and Josso]
 * link:guide-installation[Installation]
 ** link:Installation-of-OpenAM-12.0.0[Installation of OpenAM]
+** link:Installation of OpenAM Policy Agent
 ** link:Installation-and-Configuration-of-OpenDJ-2.6.0[Installation of OpenDJ]
 ** link:Installation-and-Configuration-of-ApacheDS[Installation of ApacheDS]
 ** link:Installation-of-Identity-Manager-OpenIDM[Installation of OpenIDM]
