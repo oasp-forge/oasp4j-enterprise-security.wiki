@@ -2,11 +2,11 @@
 To manage groups (applications or permission groups) and roles there are two alternatives. However, only one alternative which uses prefixes works fine so far. In the case of second alternative with nested groups, we encountered a problem in the access manager(OpenAM). OpenAM recognizes only the children of the hierarchy due to which it is not possible to know to which application a role belongs to. Further, it is not possible to assign user to applications within access manager (probably the same reason). Within OpenIDM, it is not possible to assign user to roles right now.
 
 == Working solution with application name as prefix
-. To enable a user to access applications, it is necessary to link roles to users. For that groups and roles have to be modeled in ApacheDS. A group for general roles, which are valid for all applications and a group per each application have to be created like in pictures below. Each user have to be linked to at least one role.
+. To enable a user to access applications, it is necessary to link roles to users. For that groups and roles have to be modeled in ApacheDS. A group for general roles, which are valid for all applications and a group per each application have to be created like in pictures below. Each role have to be linked to at least one user.
 +
 [NOTE]
 ====
-Every role must have at least one user. It is a good idea to have a general admin or technical user, who is a member of every group/role. It is a workaround to avoid problems by re linking user by accident from a group with only one user.
+Since each role have to be linked to at least one user, it is a good idea to have a general admin or technical user, who is a member of every group/role. It would help to avoid problems in case of re linking user by accident from a group with only one user.
 ====
 +
 [NOTE]
@@ -15,10 +15,10 @@ The prefix (application name) should have the same spelling like the name of the
 ====
 +
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/43.JPG[]
-. To see roles and groups in OpenIDM you have to do following steps (be aware in the current version of OpenIDM it is possible to see groups and roles, but you can not assign roles to user): 
-.. At first *managed groups* have to be created in OpenIDM. To create *managed groups* navigate in the admin view in OpenIDM to Ressources and click "New managed object" and create a new managed object.
+. To see roles and groups in OpenIDM ,follow the steps below (Note: in the current version of OpenIDM it is possible to see groups and roles, but you can not assign roles to user): 
+.. At first *managed groups* have to be created in OpenIDM. To create *managed groups* navigate in the admin view in OpenIDM to Resources and click "New managed object" and create a new managed object.
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/25a.JPG[]
-.. Then update __GROUP__ object type in the connection like in the picture below. Navigate Ressources -> Your connection -> Validate connector -> Edit ObjectType
+.. Then update __GROUP__ object type in the connection like in the picture below. Navigate Resources -> Your connection -> Validate connector -> Edit ObjectType
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/20.JPG[]
 Add *ldapGroups* to __ACCOUNT__ like on the picture below:
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/39.JPG[]
@@ -27,7 +27,7 @@ image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Gu
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/27.JPG[]
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/28.JPG[]
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/29.JPG[]
-.. After finishing all the steps above concerning groups/roles configuration you can see in the Admin Users Management View (example: https://openidm.sixgems.org:8443/openidmui) which roles is the selected user assigned
+.. After finishing all the steps above concerning groups/roles configuration you can see which roles is the selected user assigned in the Admin Users Management View (example: https://openidm.sixgems.org:8443/openidmui) 
 image:https://github.com/oasp-forge/oasp4j-enterprise-security/blob/Guide/pictures/42.JPG[]
 
 == Further solution with nested groups, problem in OpenAM
