@@ -38,8 +38,8 @@ image:http://fs1.directupload.net/images/150804/nqwoxziv.jpg[]
 image:http://fs1.directupload.net/images/150804/bch8mgsv.jpg[]
 image:http://fs1.directupload.net/images/150804/zuneafez.jpg[]
 +
-. Alternative 1: Upload a .ldif file instead of configuring per User Interface
- link:https://github.com/oasp-forge/oasp4j-enterprise-security/tree/Guide/config/apacheds[Example ldif file and *inetUser.ldif*]:
+. Alternative 1: Upload a .ldif file instead of configuring per User Interface. 
+ link:https://github.com/oasp-forge/oasp4j-enterprise-security/tree/Guide/config/apacheds[Example ldif file and inetUser.ldif]:
 +
 [NOTE]
 ====
