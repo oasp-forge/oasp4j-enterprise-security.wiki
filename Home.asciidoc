@@ -1,4 +1,4 @@
-= Enterprise Security
+= OASP4J Enterprise Security
 
 Welcome to the oasp4j-enterprise-security wiki!
 
@@ -8,8 +8,25 @@ Please follow the https://github.com/oasp/oasp-docgen/wiki#guidelines[OASP docum
 
 This guide is about the installation, configuration and integration of the different software components resulting in an access- and security management system/platform based on the OASP. The main driver of this project is the fact that large companies develop and maintain a variety of applications, which often have their own and broadly similar implementation of access-management. To solve this redundancy- and integrity-problem a a security platform has been developed to centralize the user-authentication process and minimize the effort of adopting new applications. Furthermore an existing sample applicatoin has been modified to demonstrate the functionality of the system.
 
-=== High level architecture
-image:https://raw.githubusercontent.com/wiki/oasp-forge/oasp4j-enterprise-security/images/Home/high_level_architecture.png[high level architecture]
+=== Status Quo
+(at the beginning of the project)
+
+image:https://raw.githubusercontent.com/wiki/oasp-forge/oasp4j-enterprise-security/images/Home/status_quo_diagram.png[sequence diagram]
+
+=== Desired status
+
+image:https://raw.githubusercontent.com/wiki/oasp-forge/oasp4j-enterprise-security/images/Home/desired_status_diagram.png[sequence diagram]
+
 === Sequence diagram
 image:https://raw.githubusercontent.com/wiki/oasp-forge/oasp4j-enterprise-security/images/Home/sequence_diagram.png[sequence diagram]
+
+=== High level architecture
+
+image:https://raw.githubusercontent.com/wiki/oasp-forge/oasp4j-enterprise-security/images/Home/high_level_architecture.png[high level architecture]
+
+=== Sequence diagram
+
+image:https://raw.githubusercontent.com/wiki/oasp-forge/oasp4j-enterprise-security/images/Home/sequence_diagram.png[sequence diagram]
+
+
 
