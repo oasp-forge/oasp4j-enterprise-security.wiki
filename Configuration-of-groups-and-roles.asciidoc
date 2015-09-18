@@ -3,7 +3,7 @@ To manage groups (applications or permission groups) and roles there are two sol
 
 == Working solution with application name as prefix
 . To enable a user to access applications, it is necessary to link roles to users. For that groups and roles have to be modeled in ApacheDS. A group for general roles (are valid for all applications) and a group per applications have to be created like in pictures below. At least one user per role have to be linked.
-[WARNING]
+[NOTE]
 ====
 Every role must have at least one user. It is a good idea to have a general admin or technical user, who is a member of every group/role. It is a workaround to avoid problems by relinking user by accident from a group with only one user.
 ====
