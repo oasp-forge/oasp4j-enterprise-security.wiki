@@ -2,6 +2,8 @@
 To manage groups (applications or permission groups) and roles there are two solutions, but only one the first solution with prefixes works fine so far. There is a further idea with nested groups, but we faced a problem in access manager OpenAM, so the access manager recognizes only the children of the hierarchy. In this case you would not know to which application belongs this role. A further problem is it is not possible to assign user to applications within access manager (probably the same reason). Within OpenIDM it is right now not possible to assign user to roles.
 
 == Working solution with application name as prefix
+. To enable a user to access applications, it is necessary to link roles to users. For that groups and roles have to be modeled in ApacheDS. A group for general roles (are valid for all applications) and a group per applications have to be created like in pictures below. At least one user per role have to be linked.
+image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/43.JPG[]
 . To see roles and groups in OpenIDM you have to do following steps (be aware in the current version of OpenIDM it is possible to see groups and roles, but you can not assign roles to user): 
 .. At first *managed groups* have to be created in OpenIDM. To create *managed groups* navigate in the admin view in OpenIDM to Ressources and click "New managed object" and create a new managed object.
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/25a.JPG[]
