@@ -15,7 +15,7 @@ The prefix (application name) should have the same spelling like the name of the
 ====
 +
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/43.JPG[]
-. To see roles and groups in OpenIDM ,follow the steps below (Note: in the current version of OpenIDM it is possible to see groups and roles, but you can not assign roles to user): 
+. To see roles and groups in OpenIDM ,follow the steps below (In the current version of OpenIDM it is possible to see groups and roles, but you can not assign roles to user): 
 .. At first *managed groups* have to be created in OpenIDM. To create *managed groups* navigate to Resources and click "New managed object" in the admin view in OpenIDM and create a new managed object.
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/25a.JPG[]
 .. Then update __GROUP__ object type in the connection like in the picture below. Navigate Resources -> Your connection -> Validate connector -> Edit ObjectType
