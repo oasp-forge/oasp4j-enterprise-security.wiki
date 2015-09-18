@@ -1,0 +1,24 @@
+This page is about our experiences setting up OpenID Connect with OpenAM.
+
+=== Step 1: Configure Your OpenID Provider
+
+For a simple proof of concept, we chose google as an identity provider. To set up your own OpenID Provider, you can again use https://backstage.forgerock.com/#!/docs/openam/12.0.0/admin-guide/chap-openid-connect#configure-openid-connect-provider[OpenAM].
+
+Go to the https://console.developers.google.com[Google Developers Console] and create a new project. From the project's dashboard, naviagte to *APIs & Auth* -> *APIs* and look for the *Google+ API*. This API must be enabled for the _UserInfo_ part of OpenID to work.
+
+Next, create a new OAuth 2.0 client ID under *APIs & Auth* -> *Credentials*
+
+=== Step 2: Configure OpenAM to Accept Login via Your OpenID Provider
+
+To set up your Identity Provider in OpenAM, Go to *Common Tasks* and look for the *Configure Social Authentication* section. For Google, Facebook, and Microsoft, there are shortcuts in this section that provide the common data for these services. For other providers you will have to set the OpenID Discovery URL and name of your provider as well as an image for the login screen yourself. Select the appropriate option for your setup.
+
+For any provider, you then have to provide the Client ID and Client Secret. In our example, you can find thesein your project in the Google Developers Console under *APIs & Auth* -> *Credentials*. Select the credentials you previously set up and copy the Client ID and Client Secret into the form at OpenAM. Now, copy the standard redirect URL from OpenAM back to the *Authorized Redirect URLs* for your credentials in the Google Developers Console.
+
+Save your settings in both OpenAM and Google.
+
+=== Step 3: Configure User Management
+
+
+=== Problems
+
+ 
