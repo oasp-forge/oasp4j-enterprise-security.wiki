@@ -105,10 +105,6 @@ Source: http://www.janua.fr/openam-security/
 
 * http://docs.forgerock.org/en/openam/latest/release-notes/index/chap-issues.html[Limitations & Known Issues]
 
-=== All features
-
-(to be filled)
-
 == JOSSO
 
 JOSSOs inception dates back to 2004 and its current versioning structure is quite confusing, since JOSSO1 as well as JOSSO2 are in active use, although JOSSO2 is the successor. JOSSO1 though does not provide all the features necessary for the intended use, e.g. account and entitlement management and storage is left to third-party software components. Moreover neither OpenID nor SAML is possible.
@@ -207,7 +203,8 @@ There is no document, which specifies the issues of the current version, but the
 * Standard Based: SAML2, OSGi, JAAS, Web Services/SOAP, EJB, Struts, Servlet/JSP,J2EE.
 * 100% Java
 
-== Comparison of special features
-
 == Conclusion
 
+Even though JOSSO2 possesses all the features necessary to deal with challenges of the project, many of them are restricted in the community edition. As a result JOSSO2 is not the best solution to use for our proof of concept.
+
+All things considered OpenAM is a better solution for what we desire, since it has all features needed and is completely open available (although one has to compile by hand to bypass the license issues of pre-compiled builds. This is only relevant for productive use.).
