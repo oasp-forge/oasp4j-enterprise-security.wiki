@@ -48,7 +48,7 @@ For uploading an .ldif file the structure of your configured DN has to be the sa
 +
 [NOTE]
 ====
-If you export a .ldif file, the structure of the file is "mixed" (Context levels and Elements / Users are in a mixed order), it could be possible that you have to adjust the file first (bring Contexts and Elements to a right order), then you can upload it without errors. 
+If you export a .ldif file, as the structure of the file is "mixed" (Context levels and Elements / Users are in a mixed order), it might be needed to adjust the file first (bring Contexts and Elements to a right order). Then it can be uploaded without errors. 
 ====
 . Alternative 2: To adjust the LDAP structure select your DN and update attributes, etc.
 +
