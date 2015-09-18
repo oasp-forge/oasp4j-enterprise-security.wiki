@@ -8,12 +8,11 @@ Please follow the https://github.com/oasp/oasp-docgen/wiki#guidelines[OASP docum
 
 This guide is about the installation, configuration and integration of the different software components resulting in an access- and security management system/platform based on the OASP. The main driver of this project is the fact that large companies develop and maintain a variety of applications, which often have their own and broadly similar implementation of access-management. To solve this redundancy- and integrity-problem a a security platform has been developed to centralize the user-authentication process and minimize the effort of adopting new applications. Furthermore an existing sample applicatoin has been modified to demonstrate the functionality of the system.
 
-=== Status Quo
-(at the beginning of the project)
+=== Status at the beginning of the project
 
 image:https://raw.githubusercontent.com/wiki/oasp-forge/oasp4j-enterprise-security/images/Home/status_quo_diagram.png[sequence diagram]
 
-=== Desired status
+=== Status at the end of the project
 
 image:https://raw.githubusercontent.com/wiki/oasp-forge/oasp4j-enterprise-security/images/Home/desired_status_diagram.png[sequence diagram]
 
