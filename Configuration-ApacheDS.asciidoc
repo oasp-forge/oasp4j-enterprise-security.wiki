@@ -38,7 +38,19 @@ image:http://fs1.directupload.net/images/150804/nqwoxziv.jpg[]
 image:http://fs1.directupload.net/images/150804/bch8mgsv.jpg[]
 image:http://fs1.directupload.net/images/150804/zuneafez.jpg[]
 +
-. To adjust the LDAP structure select your DN and update attributes, etc.
+. Alternative 1: Upload an .ldif file instead of configuring per User Interface
+Example ldif file and *inetUser.ldif*: link:https://github.com/oasp-forge/oasp4j-enterprise-security/tree/Guide/config/apacheds[download] 
++
+[NOTE]
+====
+For uploading an .ldif file the structure of your configured DN has to be the same as the structure of the .ldif file. link:https://directory.apache.org/apacheds/basic-ug/2.1.1-adding-entries.html[More Infos].
+====
++
+[NOTE]
+====
+If you export an .ldif file, the structure of the file is "mixed" (Context levels and Elements / Users are in a mixed order), it could be possible that you have to adjust the file first (bring Contexts and Elements to a right order), then you can upload it without errors. 
+====
+. Alternative 2: To adjust the LDAP structure select your DN and update attributes, etc.
 +
 * Right-click `dc=sixgems,dc=org` -> *New* -> *New Context Entry*
 * *Use existing entry as template* `dc=sixgems,dc=org`
@@ -58,16 +70,3 @@ Do not forget to delete `domain` `objectClass`, otherwise you will get an error.
 +
 Structure of your user: 
 image:http://fs1.directupload.net/images/150804/8bqup6xp.jpg[]
-+
-=== Upload an .ldif file instead of configuring per User Interface
-Example ldif file and *inetUser.ldif*: link:https://github.com/oasp-forge/oasp4j-enterprise-security/tree/Guide/config/apacheds[download] 
-+
-[NOTE]
-====
-For uploading an .ldif file the structure of your configured DN has to be the same as the structure of the .ldif file. link:https://directory.apache.org/apacheds/basic-ug/2.1.1-adding-entries.html[More Infos].
-====
-+
-[NOTE]
-====
-If you export an .ldif file, the structure of the file is "mixed" (Context levels and Elements / Users are in a mixed order), it could be possible that you have to adjust the file first (bring Contexts and Elements to a right order), then you can upload it without errors. 
-====
