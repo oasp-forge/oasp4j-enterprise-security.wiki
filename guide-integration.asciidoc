@@ -1,3 +1,0 @@
-= Integration of Access-Manager
-
-TODO
