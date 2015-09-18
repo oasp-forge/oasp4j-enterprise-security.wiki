@@ -1,15 +1,15 @@
 * link:Evaluation-and-comparison-of-OpenAM-and-Josso[Evaluation and comparison of OpenAM and Josso]
-* link:guide-installation[Installation]
+* Installation
 ** link:Installation-of-OpenAM-12.0.0[Installation of OpenAM]
 ** link:Installation-of-OpenAM-Policy-Agent[Installation of JEE Policy Agent]
 ** link:Installation-and-Configuration-of-OpenDJ-2.6.0[Installation of OpenDJ]
 ** link:Installation-and-Configuration-of-ApacheDS[Installation of ApacheDS]
 ** link:Installation-of-Identity-Manager-OpenIDM[Installation of OpenIDM]
 ** link:Installation-of-Portal-Service[Installation of Portal Service]
-* link:guide-configuration[Configuration]
+* Configuration
 ** link:Configuration-ApacheDS[Configuration of ApacheDS]
 ** link:OpenID[Configuration of OpenID]
-* link:guide-integration[Integration]
+* Integration
 ** link:Connecting-OpenAM-with-an-Identity-Provider[Identity provider to OpenAM]
 ** link:Connecting-ApacheDS-with-Identity-Manager-OpenIDM[Identity provider to OpenIDM]
 *** link:Connecting-ApacheDS-with-Identity-Manager-OpenIDM#creation-of-connection-to-apacheds[Connect OpenIDM to ApacheDS]
