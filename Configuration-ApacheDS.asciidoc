@@ -59,8 +59,8 @@ Do not forget to delete `domain` `objectClass`, otherwise you will get an error.
 Structure of your user: 
 image:http://fs1.directupload.net/images/150804/8bqup6xp.jpg[]
 +
-== Upload an .ldif file instead of configuring per User Interface
-* Example ldif file and *inetUser.ldif*: link:https://github.com/oasp-forge/oasp4j-enterprise-security/tree/Guide/config/apacheds[download] 
+=== Upload an .ldif file instead of configuring per User Interface
+Example ldif file and *inetUser.ldif*: link:https://github.com/oasp-forge/oasp4j-enterprise-security/tree/Guide/config/apacheds[download] 
 +
 [NOTE]
 ====
