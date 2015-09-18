@@ -17,9 +17,6 @@ image:https://raw.githubusercontent.com/wiki/oasp-forge/oasp4j-enterprise-securi
 
 image:https://raw.githubusercontent.com/wiki/oasp-forge/oasp4j-enterprise-security/images/Home/desired_status_diagram.png[sequence diagram]
 
-=== Sequence diagram
-image:https://raw.githubusercontent.com/wiki/oasp-forge/oasp4j-enterprise-security/images/Home/sequence_diagram.png[sequence diagram]
-
 === High level architecture
 
 image:https://raw.githubusercontent.com/wiki/oasp-forge/oasp4j-enterprise-security/images/Home/high_level_architecture.png[high level architecture]
