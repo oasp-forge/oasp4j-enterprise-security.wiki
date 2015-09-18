@@ -9,4 +9,4 @@ Requirements: JRE7 or later
 . Extract the folder into the desired location
 
 === Experience report
-ApacheDS requires more advanced LDAP knowledge than OpenDJ and has some issues which have to be considered if you use this identity provider. Please note the warning / note boxes in integration / configuration descriptions.
+ApacheDS requires more advanced LDAP knowledge than OpenDJ and has some issues which have to be considered if you use this identity provider. Please observe the warning / note boxes in integration / configuration descriptions.
