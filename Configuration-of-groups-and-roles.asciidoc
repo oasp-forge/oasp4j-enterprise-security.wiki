@@ -1,8 +1,8 @@
 == Configuration of groups and roles
-To manage groups (applications or permission groups) and roles there are two alternatives. However, only one alternative which uses prefixes works fine so far. In the case of second alternative with nested groups, we faced a problem in access manager OpenAM. The access manager recognizes only the children of the hierarchy. In this case you would not know to which application this role belongs to. Further, it is not possible to assign user to applications within access manager (probably the same reason). Within OpenIDM it is not possible to assign user to roles right now.
+To manage groups (applications or permission groups) and roles there are two alternatives. However, only one alternative which uses prefixes works fine so far. In the case of second alternative with nested groups, we encountered a problem in the access manager(OpenAM). OpenAM recognizes only the children of the hierarchy due to which it is not possible to know to which application a role belongs to. Further, it is not possible to assign user to applications within access manager (probably the same reason). Within OpenIDM, it is not possible to assign user to roles right now.
 
 == Working solution with application name as prefix
-. To enable a user to access applications, it is necessary to link roles to users. For that groups and roles have to be modeled in ApacheDS. A group for general roles (are valid for all applications) and a group per applications have to be created like in pictures below. At least one user per role have to be linked.
+. To enable a user to access applications, it is necessary to link roles to users. For that groups and roles have to be modeled in ApacheDS. A group for general roles, which are valid for all applications and a group per each application have to be created like in pictures below. Each user have to be linked to at least one role.
 +
 [NOTE]
 ====
