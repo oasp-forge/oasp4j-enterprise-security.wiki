@@ -22,4 +22,5 @@ You can now set up how users that log in via OpenID are treated. Open the OpenAM
 
 === Problems
 
+While the login via Google worked perfectly out of the box, it was not possible for the policy agent to redirect the user to the previously accessed page after a successful login. This is due to Google only allowing preconfigured redirect URLs.
  
