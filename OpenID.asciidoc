@@ -18,6 +18,7 @@ Save your settings in both OpenAM and Google.
 
 === Step 3: Configure User Management
 
+You can now set up how users that log in via OpenID are treated. Open the OpenAM consoole and navigate to *Access Control* -> *Top Level Realm* -> *Authentication*. In the Section *Module Instances* select *GoogleSocialAuthentication* (or your Provider, respectively).
 
 === Problems
 
