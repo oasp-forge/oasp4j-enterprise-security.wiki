@@ -11,7 +11,7 @@ Every role must have at least one user. It is a good idea to have a general admi
 +
 [NOTE]
 ====
-The prefix (application name) should have the same spelling like the name of the application in the poral: link:https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Installation-of-Portal-Service#step-51-set-up-routes[more info]
+The prefix (application name) should have the same spelling like the name of the application in the portal: link:https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Installation-of-Portal-Service#step-51-set-up-routes[more info]
 ====
 +
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/43.JPG[]
