@@ -1,3 +1,8 @@
+[NOTE]
+====
+ This is my new note!
+====
+
 === Criteria for the evaluation of each access manager
 
 * Usability 
