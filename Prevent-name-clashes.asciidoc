@@ -84,7 +84,7 @@ policyFunctions.externalUserPrefix = function(fullObject, value, params, propert
 		var prefixLength = prefix.length;
 		
         if (copyValue.substring(0, prefixLength)!=prefix) {
-            return [ { "policyRequirement" : "EXTERNAL_USER_PREFIX"}];
+            return [ { "policyRequirement" : "EXTERNAL_USER_PREFIX", params: {"prefix":prefix}}];
         }
 
         return [];
@@ -146,7 +146,13 @@ Edit a part of the *policy.json* config file in `..\openidm\conf\policy.json` as
 ...
 "validation" : {
 ...
-"EXTERNAL_USER_PREFIX" : "Prefix ext_ is missing",
+"EXTERNAL_USER_PREFIX" : "Prefix '__prefix__' is missing",
 ----
 After all steps the user knows that he has to add a prefix for his userName, otherwise the system does not allow to make the registration. This rule is valid not only for end users, but also for the admin who wants to create a new user account. A placeholder *ext_userName* is set to indicate user how his userName should look like.
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/41.JPG[]
+
+Adapt _authenticationFailed_ message in both _translation_ files.
+[source,js]
+----
+"authenticationFailed" : "Login/password combination is invalid or your account is inactive.",
+----
