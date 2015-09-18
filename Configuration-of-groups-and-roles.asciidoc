@@ -1,12 +1,12 @@
 == Configuration of groups and roles
-To manage groups (applications or permission groups) and roles there are two solutions, but only one the first solution with prefixes works fine so far. There is a further idea with nested groups, but we faced a problem in access manager OpenAM, so the access manager recognizes only the children of the hierarchy. In this case you would not know to which application belongs this role. A further problem is it is not possible to assign user to applications within access manager (probably the same reason). Within OpenIDM it is right now not possible to assign user to roles.
+To manage groups (applications or permission groups) and roles there are two alternatives. However, only one alternative which uses prefixes works fine so far. In the case of second alternative with nested groups, we faced a problem in access manager OpenAM. The access manager recognizes only the children of the hierarchy. In this case you would not know to which application this role belongs to. Further, it is not possible to assign user to applications within access manager (probably the same reason). Within OpenIDM it is not possible to assign user to roles right now.
 
 == Working solution with application name as prefix
 . To enable a user to access applications, it is necessary to link roles to users. For that groups and roles have to be modeled in ApacheDS. A group for general roles (are valid for all applications) and a group per applications have to be created like in pictures below. At least one user per role have to be linked.
 +
 [NOTE]
 ====
-Every role must have at least one user. It is a good idea to have a general admin or technical user, who is a member of every group/role. It is a workaround to avoid problems by relinking user by accident from a group with only one user.
+Every role must have at least one user. It is a good idea to have a general admin or technical user, who is a member of every group/role. It is a workaround to avoid problems by re linking user by accident from a group with only one user.
 ====
 +
 [NOTE]
