@@ -7,6 +7,7 @@
 ** link:Installation-of-Portal-Service[Installation of Portal Service]
 * link:guide-configuration[Configuration]
 ** link:Configuration-ApacheDS[Configuration of ApacheDS]
+** link:OpenID[Configuration of OpenID]
 * link:guide-integration[Integration]
 ** link:Connecting-OpenAM-with-an-Identity-Provider[Identity provider to OpenAM]
 ** link:Connecting-ApacheDS-with-Identity-Manager-OpenIDM[Identity provider to OpenIDM]
