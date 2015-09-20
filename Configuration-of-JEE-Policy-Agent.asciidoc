@@ -1,6 +1,9 @@
-In this section a few configuration steps of the JEE Policy Agent will be covered. In general the default configuration of the Agent satisfies our needs of protecting the application landscape. 
+In this section a few configuration steps of the JEE Policy Agent will be covered. In general the default configuration of the Agent satisfies our needs of protecting the application landscape.
 
 === Prerequisites
 
 * link:https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Installation-of-OpenAM-12.0.0[OpenAM is installed and running]
 * link:https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Installation-of-OpenAM-Policy-Agent[JEE Policy Agent installed]
+
+To configure the JEE Policy Agent follow the path in the OpenAM admin console: _*Access-Control < realmName < agents < agentName*_
+
