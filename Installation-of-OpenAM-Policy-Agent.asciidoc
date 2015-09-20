@@ -41,29 +41,6 @@ Protect your password-file (e.g. through '$ chmod 400 /path/to/file/pwd.txt')
 . Make sure OpenAM is running
 . In the Folder of the unzipped Policy Agent run *agentadmin --install*
 . Pass in the inquired Information concerning the JEE Poicy Agent Profile you configured in Step 1.
-. 4.Take note of the configuration files and log locations.
 
-Each agent instance that you install on the system has its own numbered configuration and logs directory. The first agent's configuration and logs are thus located under the directory j2ee_agents/tomcat_v6_agent/Agent_001/.
-
-
-config/OpenSSOAgentBootstrap.properties 
-
-
-Used to bootstrap the J2EE policy agent, allowing the agent to connect to OpenAM and download its configuration
-
-config/OpenSSOAgentConfiguration.properties 
-
-
-Only used if you configured the J2EE policy agent to use local configuration
-
-logs/audit/ 
-
-
-Operational audit log directory, only used if remote logging to OpenAM is disabled
-
-logs/debug/ 
-
-
-Debug directory where the debug.out debug file resides. Useful in troubleshooting policy agent issues.
-
+After successful installation the configuration and log files of the new agent will be stored. Each agent instance that you install on the system has its own numbered configuration and logs directory. The first agent's configuration and logs are thus located under the directory _j2ee_agents/tomcat_v6_agent/Agent_001/_
 
