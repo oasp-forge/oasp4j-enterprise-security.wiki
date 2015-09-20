@@ -7,7 +7,7 @@ In this section the installation of the OpenAM Policy Agent will be covered. The
 
 === Prerequisites
 
-* an OpenAM app installed and running (see link:https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Installation-of-OpenAM-12.0.0[OpenAM installation guide]) - further referred as OpenAM-Tomcat
+* A Tomcat instance with OpenAM installed and running (see link:https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Installation-of-OpenAM-12.0.0[OpenAM installation guide]) - further referred as OpenAM-Tomcat
 * a seperate Tomcat instance running on the same, or another virtual Maschine - further referred as Agent-Tomcat
 
 === Installation
@@ -15,3 +15,9 @@ In this section the installation of the OpenAM Policy Agent will be covered. The
 ==== Step 1: Create a new JEE Agent Profil in OpenAM
 
 Before installing the Policy Agent on the Agent-Tomcat, it is recommended to create an Agent Profil in the OpenAM administration console. Therefore login to then OpenAM console with your OpenAM admin account (e.g. 'amAdmin'). Follow the path *_access-control < realmName < agents < J2EE_* and click on the "new..." button as shown below:
+
+pic1
+
+In the "New Policy agent" mask the following attributes need to be configured:
+* _Name_: 
+
