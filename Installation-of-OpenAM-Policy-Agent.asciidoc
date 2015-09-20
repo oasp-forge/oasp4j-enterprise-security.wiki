@@ -40,3 +40,7 @@ Protect your password-file (e.g. through '$ chmod 400 /path/to/file/pwd.txt')
 . Shut down the Agent-Tomcat
 . Make sure OpenAM is running
 . In the Folder of the unzipped Policy Agent run *agentadmin --install*
+. Pass in the inquired Information concerning the JEE Poicy Agent Profile you configured in Step 1.
+
+pic 2
+
