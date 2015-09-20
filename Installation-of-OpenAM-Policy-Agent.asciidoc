@@ -42,5 +42,9 @@ Protect your password-file (e.g. through '$ chmod 400 /path/to/file/pwd.txt')
 . In the Folder of the unzipped Policy Agent run *agentadmin --install*
 . Pass in the inquired Information concerning the JEE Poicy Agent Profile you configured in Step 1.
 
+pic2
+
 After successful installation the configuration and log files of the new agent will be stored. Each agent instance that you install on the system has its own numbered configuration and logs directory. The first agent's configuration and logs are thus located under the directory _j2ee_agents/tomcat_v6_agent/Agent_001/_
+
+. fgh
 
