@@ -8,7 +8,7 @@ In this section the installation of the OpenAM Policy Agent will be covered. The
 === Prerequisites
 
 * A Tomcat instance with OpenAM installed and running (see link:https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Installation-of-OpenAM-12.0.0[OpenAM installation guide]) - further referred as OpenAM-Tomcat
-* a seperate Tomcat instance running on the same, or another virtual Maschine - further referred as Agent-Tomcat
+* a seperate Tomcat instance running on the same or another virtual Maschine - further referred as Agent-Tomcat
 * Unzipped Version of the JEE Policy Agent (see link above)
 
 === Installation
