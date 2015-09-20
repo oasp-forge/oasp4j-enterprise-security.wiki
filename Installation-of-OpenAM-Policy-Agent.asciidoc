@@ -3,3 +3,7 @@ In this section the installation of the OpenAM Policy Agent will be covered. The
 === Useful links
 
 * link:https://backstage.forgerock.com/#!/docs/openam-policy-agents/3.3.0/jee-install-guide[Policy Agent installation guide]
+
+=== Prerequisites
+
+* an OpenAM app installed and running
