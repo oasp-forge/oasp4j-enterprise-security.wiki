@@ -14,4 +14,4 @@ In this section the installation of the OpenAM Policy Agent will be covered. The
 
 ==== Step 1: Create a new JEE Agent Profil in OpenAM
 
-Before installing the Policy Agent on the Agent-Tomcat, it is recommended to create an Agent Profil in the OpenAM Administration Console. Therefore login to then OpenAM console with your OpenAM admin account (e.g. 'amAdmin'). Follow the path _*access-control < realmName < agents < J2EE*_
+Before installing the Policy Agent on the Agent-Tomcat, it is recommended to create an Agent Profil in the OpenAM Administration Console. Therefore login to then OpenAM console with your OpenAM admin account (e.g. 'amAdmin'). Follow the path *_access-control < realmName < agents < J2EE_*
