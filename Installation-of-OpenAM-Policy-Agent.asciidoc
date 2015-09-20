@@ -19,5 +19,6 @@ Before installing the Policy Agent on the Agent-Tomcat, it is recommended to cre
 pic1
 
 In the "New Policy agent" mask the following attributes need to be configured:
-* _Name_: 
+
+* *Name*: 
 
