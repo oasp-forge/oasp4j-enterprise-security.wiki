@@ -38,3 +38,5 @@ Protect your password-file (e.g. through '$ chmod 400 /path/to/file/pwd.txt')
 ==== Step 3: Install Policy Agent into Tomcat
 
 . Shut down the Agent-Tomcat
+. Make sure OpenAM is running
+. In the Folder of the unzipped Policy Agent run *agentadmin --install*
