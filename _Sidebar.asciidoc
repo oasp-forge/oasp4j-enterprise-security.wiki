@@ -10,6 +10,7 @@
 ** link:Configuration-of-JEE-Policy-Agent[Configuration of JEE Policy Agent]
 ** link:Configuration-ApacheDS[Configuration of ApacheDS]
 ** link:OpenID[Configuration of OpenID]
+** link:Configuration-of-Kerberos[Configuration of Kerberos]
 * Integration
 ** link:Connecting-OpenAM-with-an-Identity-Provider[Identity provider to OpenAM]
 ** link:Connecting-ApacheDS-with-Identity-Manager-OpenIDM[Identity provider to OpenIDM]
