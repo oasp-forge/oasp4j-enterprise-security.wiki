@@ -27,6 +27,8 @@ In the "New Policy agent" mask the following attributes need to be configured:
 * *Server URL*: The full URL to an OpenAM instance (e.g. http://openam.sixgems.org:8080/OpenAMTest)
 * *Agent URL*: The URL to the Agent-Tomcat that will act as central Portal (e.g. http://portal.sixgems.org:8080/portal) Note: the /portal - URL Extension is irrelevant in this case, because of the fact, that we will install the link:https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Installation-of-Portal-Service[portal-Service] as ROOT-app of our Agent-Tomcat to protect the hole server, but OpenAM enforces a value to be set.
 
+image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/45.png[]
+
 After the Policy Agent is created we can continue with the installation of the actual Policy Agent on the Agent-Tomcat.
 
 ==== Step 2: Create a Password File
