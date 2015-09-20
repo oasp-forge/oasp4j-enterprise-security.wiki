@@ -34,4 +34,7 @@ After the Policy Agent is created we can continue with the installation of the a
 Create a text file on your file system (e.g. /path/to/file/pwd.txt) containing only the password for the agent profile you created in Step 1.
 
 Protect your password-file (e.g. through '$ chmod 400 /path/to/file/pwd.txt')
+
 ==== Step 3: Install Policy Agent into Tomcat
+
+. Shut down the Agent-Tomcat
