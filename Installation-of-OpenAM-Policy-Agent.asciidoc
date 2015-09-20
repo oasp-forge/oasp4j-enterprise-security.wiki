@@ -28,4 +28,6 @@ In the "New Policy agent" mask the following attributes need to be configured:
 
 After the Policy Agent is created we can continue with the installation of the actual Policy Agent on the Agent-Tomcat.
 
-==== Step 2: Create a new JEE Agent Profile in OpenAM
+==== Step 2: Create a Password File
+
+Create a text file on your file system (e.g. path/to/file/pwd.txt) containing only the password for the agent profile you created in Step 1.
