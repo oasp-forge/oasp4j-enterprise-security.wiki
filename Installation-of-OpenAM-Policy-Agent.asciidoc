@@ -6,4 +6,4 @@ In this section the installation of the OpenAM Policy Agent will be covered. The
 
 === Prerequisites
 
-* an OpenAM app installed and running
+* an OpenAM app installed and running (see link:https://github.com/oasp-forge/oasp4j-enterprise-security/wiki/Installation-of-OpenAM-12.0.0[this guide])
