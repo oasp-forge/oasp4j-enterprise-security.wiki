@@ -1,8 +1,9 @@
-In this section the installation of the OpenAM Policy Agent will be covered. The targeted security plattform uses the JEE Policy Agent for Java-based application Server to keep the flexibility of writing additional or customized security logic in Java (e.g. through Netflix Zuul Filter)
+In this section the installation of the OpenAM Policy Agent will be covered. The targeted security plattform uses the JEE Policy Agent for Java-based application Server to keep the flexibility of writing additional or customized security logic in Java (e.g. through Netflix Zuul Filter).
 
 === Useful links
 
 * link:https://backstage.forgerock.com/#!/docs/openam-policy-agents/3.3.0/jee-install-guide[Policy Agent installation guide]
+* link:https://backstage.forgerock.com/#!/downloads/OpenAM/J2EE%20Policy%20Agents[Policy Agent Download]
 
 === Prerequisites
 
@@ -13,4 +14,4 @@ In this section the installation of the OpenAM Policy Agent will be covered. The
 
 ==== Step 1: Create a new JEE Agent Profil in OpenAM
 
-Before installing the Policy Agent on the Agent-Tomcat, it is recommended to create an Agent Profil in the OpenAM Administration Console.
+Before installing the Policy Agent on the Agent-Tomcat, it is recommended to create an Agent Profil in the OpenAM Administration Console. Therefore login to then OpenAM console with your OpenAM admin account (e.g. 'amAdmin'). Enter access-control < realmName < agents < J2EE
