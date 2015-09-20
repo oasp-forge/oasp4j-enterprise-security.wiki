@@ -49,4 +49,21 @@ After successful installation the configuration and log files of the new agent w
 ==== Step 4: Post Installation steps
 
 . Add the agent application web archive to Tomcat's webapps ($ cp /path/to/j2ee_agents/tomcat_v6_agent/etc/agentapp.war /path/to/tomcat/webapps/)
-. Either the _web.xml_ of the Agent-Tomcat itself or the _web.xml_ of the Portal-app running on the Agent-Tomcat need to have the follwing servlet-filter and servlet-filter-mapping
+. Either the _web.xml_ of the Agent-Tomcat itself or the _web.xml_ of the Portal-app running on the Agent-Tomcat need to have the follwing servlet-filter and servlet-filter-mapping:
+
+====
+<filter>
+  <filter-name>Agent</filter-name>
+  <display-name>Agent</display-name>
+  <description>OpenAM Policy Agent Filter</description>
+ <filter-class>com.sun.identity.agents.filter.AmAgentFilter</filter-class>
+ </filter>
+ <filter-mapping>
+  <filter-name>Agent</filter-name>
+  <url-pattern>/*</url-pattern>
+  <dispatcher>REQUEST</dispatcher>
+  <dispatcher>INCLUDE</dispatcher>
+  <dispatcher>FORWARD</dispatcher>
+  <dispatcher>ERROR</dispatcher>
+ </filter-mapping>
+====
