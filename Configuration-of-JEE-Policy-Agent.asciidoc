@@ -9,7 +9,7 @@ To configure the JEE Policy Agent follow the path in the OpenAM admin console: _
 
 ==== Configure SSO-only policy enforcement
 
-On the "Global"-tab of the Agent configuration choose the value "SSO_ONLY" as global Agent-Filter mode:
+On the "Global"-tab of the Agent configuration choose the value "SSO_ONLY" as global Agent-Filter mode. This mode enforces, that users, who try to Access the application landscape are actually authenticated on OpenAM. Otherwise they will be redirected to the Login-Screen of OpenAM.
 
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/48.png[]
 
