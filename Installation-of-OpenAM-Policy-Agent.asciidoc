@@ -49,4 +49,4 @@ After successful installation the configuration and log files of the new agent w
 ==== Step 4: Post Installation steps
 
 . Add the agent application web archive to Tomcat's webapps ($ cp /path/to/j2ee_agents/tomcat_v6_agent/etc/agentapp.war /path/to/tomcat/webapps/)
-
+. Either the web.xml of the Agent-Tomcat itself or the web.xml of the Portal-app running on the Agent-Tomcat need to have the follwing servlet-filter and servlet-filter-mapping
