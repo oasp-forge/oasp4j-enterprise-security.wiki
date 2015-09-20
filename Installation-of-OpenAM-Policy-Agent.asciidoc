@@ -22,5 +22,5 @@ In the "New Policy agent" mask the following attributes need to be configured:
 
 * *Name*: The name for the agent Profile
 * *Password*: Password the agent uses to authenticate to OpenAM
-* *Configuration*: *Centralized* configurations are stored in the OpenAM configuration store and can be managed through the OpenAM console. *Local* configurations are stored in a file alongside the Agent. For our purpose a centralized configuration is sufficient.
+* *Configuration*: _Centralized_ configurations are stored in the OpenAM configuration store and can be managed through the OpenAM console. _Local_ configurations are stored in a file alongside the Agent. For our purpose a centralized configuration is sufficient.
 
