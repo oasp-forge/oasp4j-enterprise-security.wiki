@@ -15,7 +15,7 @@ image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Gu
 
 ==== Enable Cross-Domain SSO
 
-In case different Virtual Maschines and therefore different host-names are used for OpenAM and the Portal-Service, it is necessary to enable Cross-Domain SSO in the "SSO"-tab ob the Agent configuration:
+In case different Virtual Maschines and therefore different host-names are used for OpenAM and the Portal-Service, it is necessary to enable Cross-Domain SSO in the "SSO"-tab of the Agent configuration:
 
 image:https://raw.githubusercontent.com/oasp-forge/oasp4j-enterprise-security/Guide/pictures/49.png[]
 
