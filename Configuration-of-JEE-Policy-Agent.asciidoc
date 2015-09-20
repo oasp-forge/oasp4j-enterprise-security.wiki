@@ -1,4 +1,4 @@
-In this section a few configuration steps of the JEE Policy Agent will be covered. In general the default configuration of the Agent suites 
+In this section a few configuration steps of the JEE Policy Agent will be covered. In general the default configuration of the Agent satisfies our needs of protecting the application landscape. 
 
 === Prerequisites
 
