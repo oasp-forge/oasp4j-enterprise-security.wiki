@@ -68,3 +68,5 @@ After successful installation the configuration and log files of the new agent w
   <dispatcher>ERROR</dispatcher>
  </filter-mapping>
 ----
+
+This ensures that each request to the web application Container gets handled by the Policy Agent
